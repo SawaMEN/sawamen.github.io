@@ -28,6 +28,37 @@ const projects = catalog.projects
 const dialog = byId("project-dialog");
 const search = byId("search");
 const filters = [...document.querySelectorAll("[data-filter]")];
+const categoryFilter = byId("category-filter");
+const sortOrder = byId("sort-order");
+const themeButton = byId("theme-toggle");
+const mediaTheme = window.matchMedia("(prefers-color-scheme: dark)");
+let savedTheme = "";
+try { savedTheme = localStorage.getItem("sawamen-theme") || ""; } catch {}
+function setTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+  themeButton.textContent = theme === "dark" ? "☼" : "☾";
+  themeButton.setAttribute("aria-label", theme === "dark" ? "Светлая тема" : "Тёмная тема");
+  document.querySelector('meta[name="theme-color"]').content = theme === "dark" ? "#10141c" : "#f4f6f8";
+}
+setTheme(savedTheme === "light" || savedTheme === "dark" ? savedTheme : mediaTheme.matches ? "dark" : "light");
+themeButton.addEventListener("click", () => {
+  savedTheme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  try { localStorage.setItem("sawamen-theme", savedTheme); } catch {}
+  setTheme(savedTheme);
+});
+mediaTheme.addEventListener?.("change", (event) => { if (!savedTheme) setTheme(event.matches ? "dark" : "light"); });
+for (const category of [...new Set(projects.map(p => p.category).filter(Boolean))].sort(names.compare)) {
+  const option = document.createElement("option");
+  option.value = category;
+  option.textContent = category;
+  categoryFilter.append(option);
+}
+const stats = [[projects.length, "проектов"], [projects.filter(p => p.releases.length).length, "с релизами"], [new Set(projects.map(p => p.category).filter(Boolean)).size, "категорий"]];
+for (const [value, label] of stats) {
+  const item = node("div", "stat");
+  item.append(node("strong", "", String(value)), node("span", "", label));
+  byId("hero-stats").append(item);
+}
 let filter = "all";
 let returnHash = "#projects";
 
@@ -70,25 +101,56 @@ function chip(release) {
   return label;
 }
 
+function projectIcon(project) {
+  const kinds = {
+    "Устройства": ["device", "M4 5h16v12H4z M9 21h6 M12 17v4 M8 9h8 M8 13h3"],
+    "Android": ["android", "M7 3l2 3 M17 3l-2 3 M5 13a7 7 0 0 1 14 0v5H5z M9 11h.01 M15 11h.01 M9 18v3 M15 18v3"],
+    "Сеть": ["network", "M12 3l8 5v8l-8 5-8-5V8z M4 8l8 5 8-5 M12 13v8"],
+    "Боты": ["bot", "M4 8h16v12H4z M12 4v4 M8 12h.01 M16 12h.01 M8 16h8"],
+    "Утилиты": ["tool", "M14 5a5 5 0 0 0-6 6L3 16l5 5 5-5a5 5 0 0 0 6-6l-4 4-5-5z"]
+  };
+  const [kind, path] = kinds[project.category] || ["code", "M9 6l-6 6 6 6 M15 6l6 6-6 6"];
+  const wrapper = node("span", "project-icon icon-" + kind);
+  wrapper.setAttribute("aria-hidden", "true");
+  const ns = "http://www.w3.org/2000/svg";
+  const svg = document.createElementNS(ns, "svg");
+  svg.setAttribute("viewBox", "0 0 24 24");
+  svg.setAttribute("fill", "none");
+  svg.setAttribute("stroke", "currentColor");
+  svg.setAttribute("stroke-width", "1.65");
+  svg.setAttribute("stroke-linecap", "round");
+  svg.setAttribute("stroke-linejoin", "round");
+  const shape = document.createElementNS(ns, "path");
+  shape.setAttribute("d", path);
+  svg.append(shape);
+  wrapper.append(svg);
+  return wrapper;
+}
+
 function card(project) {
   const item = node("article", "project-card");
   const top = node("div", "card-top");
+  const icon = projectIcon(project);
+  const type = node("span", "category", categoryText(project));
   const repository = link("↗", project.url);
   repository.setAttribute("aria-label", project.title + " на GitHub");
   repository.title = "Репозиторий на GitHub";
-  top.append(node("span", "category", categoryText(project)), repository);
-
+  top.append(icon, type, repository);
   const heading = node("h3");
   heading.append(link(project.title, projectHash(project)));
-
   const latest = project.releases.find((release) => !release.preview) || project.releases[0];
   const bottom = node("div", "card-bottom");
   if (latest) bottom.append(chip(latest));
-  const history = link("История →", projectHash(project, latest), "history-link");
-  history.setAttribute("aria-label", "История изменений проекта " + project.title);
-  bottom.append(history);
-
-  item.append(top, heading, node("p", "", project.summary), bottom);
+  else bottom.append(node("span", "no-release", "Исходный код"));
+  const actions = node("div", "card-actions");
+  actions.append(link("Подробнее", projectHash(project), "history-link"));
+  if (latest) {
+    const download = link(latest.assets.length ? "Скачать ↓" : "Релиз →", projectHash(project, latest), "download-link");
+    download.setAttribute("aria-label", (latest.assets.length ? "Скачать " : "Релиз ") + project.title);
+    actions.append(download);
+  } else actions.append(link("GitHub ↗", project.url, "download-link"));
+  bottom.append(actions);
+  item.append(top, heading, node("p", "", project.summary || "Исходный код и документация проекта на GitHub."), bottom);
   return item;
 }
 
@@ -101,11 +163,15 @@ function renderProjects() {
   const visible = projects.filter((project) => {
     if (filter === "forks" && !project.fork) return false;
     if (filter === "originals" && project.fork) return false;
+    if (filter === "releases" && !project.releases.length) return false;
+    if (categoryFilter.value && categoryFilter.value !== project.category) return false;
     const text = normalize([project.name, project.title, categoryText(project), project.summary].join(" "));
     return words.every((word) => text.includes(word));
   });
+  if (sortOrder.value === "updated") visible.sort((a,b) => b.pushed.localeCompare(a.pushed) || names.compare(a.title,b.title));
+  if (sortOrder.value === "name") visible.sort((a,b) => names.compare(a.title,b.title));
   const noun = {one: "проект", few: "проекта", many: "проектов", other: "проекта"};
-  byId("project-count").textContent = visible.length + " " + noun[counts.select(visible.length)];
+  byId("project-count").textContent = visible.length + " " + noun[counts.select(visible.length)] + " из " + projects.length;
   byId("project-grid").replaceChildren(...visible.map(card));
   byId("empty").hidden = visible.length > 0;
   for (const button of filters) button.setAttribute("aria-pressed", String(button.dataset.filter === filter));
@@ -239,6 +305,7 @@ function versionSection(release, selected) {
   const actions = node("div", "version-actions");
   if (release.assets.length) {
     const assets = node("details", "asset-list");
+    assets.open = selected;
     assets.append(node("summary", "", "Файлы релиза (" + release.assets.length + ")"));
     const list = node("ul");
     for (const asset of release.assets) {
@@ -304,6 +371,8 @@ function syncLocation() {
 }
 
 search.addEventListener("input", renderProjects);
+categoryFilter.addEventListener("change", renderProjects);
+sortOrder.addEventListener("change", renderProjects);
 for (const button of filters) {
   button.addEventListener("click", () => {
     filter = button.dataset.filter;
@@ -313,6 +382,8 @@ for (const button of filters) {
 byId("reset-search").addEventListener("click", () => {
   search.value = "";
   filter = "all";
+  categoryFilter.value = "";
+  sortOrder.value = "recommended";
   renderProjects();
   search.focus();
 });

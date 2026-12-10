@@ -4,7 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Публичные проекты SawaMEN на GitHub. Описание, загрузки и история версий.">
-  <meta name="theme-color" content="#f7f8fc">
+  <meta name="theme-color" content="#10141c">
+  <meta name="color-scheme" content="dark light">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27%2310141c%27/%3E%3Cpath d=%27M44 19H26a9 9 0 0 0 0 18h12a5 5 0 0 1 0 10H20%27 fill=%27none%27 stroke=%27%2388e3cc%27 stroke-width=%277%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
   <title>SawaMEN — проекты и релизы</title>
   <style data-styles></style>
 </head>
@@ -13,30 +15,32 @@
   <header class="site-header" id="top">
     <div class="frame header-inner">
       <a class="brand" href="#top">
-        <span class="brand-mark" aria-hidden="true">S</span>
+        <span class="brand-mark" aria-hidden="true">S<span>.</span></span>
         <span>SawaMEN</span>
       </a>
       <nav class="site-nav" aria-label="Навигация по сайту">
         <a href="#projects">Проекты</a>
         <a href="#updates">Обновления</a>
       </nav>
-      <a class="github-link" href="https://github.com/SawaMEN">GitHub <span aria-hidden="true">↗</span></a>
+      <div class="header-actions"><button type="button" class="theme-button" id="theme-toggle" aria-label="Переключить тему" title="Переключить тему">☼</button><a class="github-link" href="https://github.com/SawaMEN">GitHub <span aria-hidden="true">↗</span></a></div>
     </div>
   </header>
 
   <main class="frame">
     <div class="hero">
       <div class="hero-intro">
-        <h1>Проекты<br>и релизы<span>.</span></h1>
-        <p>Приложения и утилиты для Android, сетей<br class="desktop-break"> и восстановления устройств.</p>
-        <a class="hero-link" href="#projects">Открыть каталог <span aria-hidden="true">↓</span></a>
+        <div class="eyebrow"><span class="signal"></span> SawaMEN / Open source</div>
+        <h1>Софт. Инструменты.<br><span>Возможности.</span></h1>
+        <p>Приложения для Android, сетевые инструменты, программы для восстановления устройств и другие проекты.</p>
+        <div class="hero-actions"><a class="hero-link" href="#projects">Найти приложение <span aria-hidden="true">↓</span></a><a class="secondary-link" href="#updates">Новые версии →</a></div>
+        <div class="hero-stats" id="hero-stats" aria-label="Статистика каталога"></div>
       </div>
       <aside class="featured" id="featured" aria-label="Свежий релиз" hidden>
         <div class="featured-meta">
-          <span class="featured-label">Свежий релиз</span>
+          <span class="featured-label">Последний релиз</span>
           <time id="featured-date"></time>
         </div>
-        <div class="featured-content">
+        <div class="featured-art" aria-hidden="true"><svg viewBox="0 0 260 112" fill="none"><path d="M12 56h54l18-32h65l18 32h81M12 89h54l18-33h65l18 33h81M116 24v64" stroke="currentColor" stroke-width="1.5"/><rect x="91" y="12" width="50" height="88" rx="14" fill="var(--surface)" stroke="currentColor"/><path d="M105 45l11-11 11 11m-11-11v30m-11 9h22" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="56" r="4" fill="currentColor"/><circle cx="248" cy="89" r="4" fill="currentColor"/><circle cx="248" cy="56" r="4" fill="currentColor"/></svg></div><div class="featured-content">
           <div class="featured-title" id="featured-title"></div>
           <p id="featured-description"></p>
         </div>
@@ -47,7 +51,7 @@
     <section class="section" id="projects" aria-labelledby="projects-heading">
       <div class="section-heading">
         <div>
-          <h2 id="projects-heading">Каталог</h2>
+          <h2 id="projects-heading">Проекты</h2>
           <p class="section-caption" id="project-count" aria-live="polite"></p>
         </div>
         <label class="search">
@@ -56,11 +60,12 @@
           <input id="search" type="search" placeholder="Поиск проектов" autocomplete="off">
         </label>
       </div>
-      <div class="filters" role="group" aria-label="Тип проектов">
+      <div class="catalog-controls"><div class="filters" role="group" aria-label="Тип проектов">
         <button type="button" data-filter="all" aria-pressed="true">Все</button>
         <button type="button" data-filter="originals" aria-pressed="false">Свои проекты</button>
         <button type="button" data-filter="forks" aria-pressed="false">Форки</button>
-      </div>
+        <button type="button" data-filter="releases" aria-pressed="false">Есть релизы</button>
+      </div><div class="selects"><label class="sr-only" for="category-filter">Категория</label><select id="category-filter"><option value="">Все категории</option></select><label class="sr-only" for="sort-order">Сортировка</label><select id="sort-order"><option value="recommended">Рекомендуемые</option><option value="updated">По обновлению</option><option value="name">По названию</option></select></div></div>
       <div id="project-grid" class="project-grid" aria-label="Проекты"></div>
       <div class="empty" id="empty" hidden>
         <p>Проекты не найдены.</p>
@@ -73,7 +78,7 @@
       <div class="section-heading">
         <div>
           <h2 id="updates-heading">Последние релизы</h2>
-          <p class="section-caption">История версий и файлы для скачивания</p>
+          <p class="section-caption">Новые версии приложений и изменения</p>
         </div>
       </div>
       <ul class="release-list" id="release-list"></ul>
@@ -96,7 +101,7 @@
       <p class="dialog-summary" id="project-summary"></p>
       <div class="dialog-links" id="project-links"></div>
       <section class="dialog-versions" aria-labelledby="versions-heading">
-        <h3 id="versions-heading">История изменений</h3>
+        <h3 id="versions-heading">Версии и скачивание</h3>
         <div id="project-versions"></div>
       </section>
     </div>
