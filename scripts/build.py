@@ -13,7 +13,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OWNER = "SawaMEN"
-EXCLUDED = {OWNER.lower(), f"{OWNER.lower()}.github.io", ".github"}
+ORGANIZATION = "RedGreenBOX"
+OWNERS = {OWNER.casefold(), ORGANIZATION.casefold()}
+EXCLUDED = {OWNER.casefold(), ORGANIZATION.casefold(), f"{OWNER.casefold()}.github.io", ".github"}
+HIDDEN = {"mbpostel", "mbpostel_updater", "test001"}
+ALLOWED_FORKS = {("sawamen", "hiddify-app")}
 CHANGELOG = re.compile(r"^(changelog|change[-_]log|changes|release[-_ ]?notes|history)(\.[a-z]+)?$", re.I)
 
 
@@ -36,12 +40,22 @@ def github(resource, *, missing=None):
         raise RuntimeError(f"GitHub API {error.code} for {resource}") from error
 
 
+def visible_project(owner, name, fork, archived):
+    owner, name = owner.casefold(), name.casefold()
+    return (
+        owner in OWNERS
+        and name not in EXCLUDED
+        and not (owner == OWNER.casefold() and name in HIDDEN)
+        and not archived
+        and (not fork or (owner, name) in ALLOWED_FORKS)
+    )
+
+
 def is_public_project(repo):
     return (
-        repo["owner"]["login"].casefold() == OWNER.casefold()
-        and not repo["private"]
+        not repo["private"]
         and repo.get("visibility") == "public"
-        and repo["name"].casefold() not in EXCLUDED
+        and visible_project(repo["owner"]["login"], repo["name"], repo["fork"], repo["archived"])
     )
 
 
@@ -76,6 +90,7 @@ def project_record(repo, releases, entries):
 
     return {
         "name": repo["name"],
+        "owner": repo["owner"]["login"],
         "description": repo["description"] or "",
         "url": repo["html_url"],
         "branch": repo["default_branch"],
@@ -93,7 +108,7 @@ def project_record(repo, releases, entries):
 
 
 def fetch_project(repo):
-    resource = f"repos/{OWNER}/{urllib.parse.quote(repo['name'], safe='')}"
+    resource = f"repos/{urllib.parse.quote(repo['owner']['login'], safe='')}/{urllib.parse.quote(repo['name'], safe='')}"
     releases = github(f"{resource}/releases?per_page=5")
     entries = github(f"{resource}/contents", missing=[])
     return project_record(repo, releases, entries)
@@ -101,13 +116,14 @@ def fetch_project(repo):
 
 def refresh_catalog():
     repos = []
-    page_number = 1
-    while True:
-        page = github(f"users/{OWNER}/repos?type=owner&per_page=100&page={page_number}")
-        repos.extend(repo for repo in page if is_public_project(repo))
-        if len(page) < 100:
-            break
-        page_number += 1
+    for endpoint in (f"users/{OWNER}/repos?type=owner", f"orgs/{ORGANIZATION}/repos?type=public"):
+        page_number = 1
+        while True:
+            page = github(f"{endpoint}&per_page=100&page={page_number}")
+            repos.extend(repo for repo in page if is_public_project(repo))
+            if len(page) < 100:
+                break
+            page_number += 1
 
     if not repos:
         raise RuntimeError("GitHub returned an empty public catalog")
@@ -120,8 +136,16 @@ def refresh_catalog():
 
 def build_page(catalog, output_directory):
     descriptions = json.loads((ROOT / "catalog/descriptions.json").read_text(encoding="utf-8"))
+    # Apply the same visibility policy to offline snapshots and live data.
+    selected = []
     for project in catalog["projects"]:
-        project["editorial"] = descriptions.get(project["name"], {})
+        owner = project.get("owner") or urllib.parse.urlparse(project["url"]).path.split("/")[1]
+        if not visible_project(owner, project["name"], project["fork"], project["archived"]):
+            continue
+        project["owner"] = owner
+        project["editorial"] = descriptions.get(f"{owner}/{project['name']}", descriptions.get(project["name"], {}) if owner.casefold() == OWNER.casefold() else {})
+        selected.append(project)
+    catalog = {**catalog, "projects": selected}
 
     site = ROOT / "site"
     template = (site / "index.html").read_text(encoding="utf-8")

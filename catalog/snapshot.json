@@ -163,7 +163,8 @@
             }
           ]
         }
-      ]
+      ],
+      "owner": "SawaMEN"
     },
     {
       "name": "AI-bot",
@@ -327,20 +328,8 @@
             }
           ]
         }
-      ]
-    },
-    {
-      "name": "b4",
-      "description": "Network packet processor with a friendly UI for circumventing Deep Packet Inspection (DPI) systems.",
-      "url": "https://github.com/SawaMEN/b4",
-      "branch": "main",
-      "language": "Go",
-      "pushed": "2026-09-22T16:06:54Z",
-      "fork": true,
-      "archived": false,
-      "hasIssues": false,
-      "changelog": "https://github.com/SawaMEN/b4/blob/main/changelog.md",
-      "releases": []
+      ],
+      "owner": "SawaMEN"
     },
     {
       "name": "boosty_downloader",
@@ -379,7 +368,8 @@
             }
           ]
         }
-      ]
+      ],
+      "owner": "SawaMEN"
     },
     {
       "name": "Firewall-UI",
@@ -533,7 +523,8 @@
             }
           ]
         }
-      ]
+      ],
+      "owner": "SawaMEN"
     },
     {
       "name": "hiddify-app",
@@ -582,203 +573,8 @@
             }
           ]
         }
-      ]
-    },
-    {
-      "name": "hysteria2",
-      "description": "Hysteria2 installer for Ubuntu 22.04 / 24.04",
-      "url": "https://github.com/SawaMEN/hysteria2",
-      "branch": "main",
-      "language": "",
-      "pushed": "2026-02-18T08:03:02Z",
-      "fork": true,
-      "archived": false,
-      "hasIssues": false,
-      "changelog": null,
-      "releases": []
-    },
-    {
-      "name": "KitsuneMagisk",
-      "description": "A fork of KitsuneMagisk. Thanks to the original author @HuskyDG.",
-      "url": "https://github.com/SawaMEN/KitsuneMagisk",
-      "branch": "kitsune",
-      "language": "C++",
-      "pushed": "2026-11-29T22:17:26Z",
-      "fork": true,
-      "archived": false,
-      "hasIssues": false,
-      "changelog": null,
-      "releases": []
-    },
-    {
-      "name": "MBpostel",
-      "description": "Programms for analitic Postel Hostel",
-      "url": "https://github.com/SawaMEN/MBpostel",
-      "branch": "master",
-      "language": "C#",
-      "pushed": "2023-12-17T17:22:42Z",
-      "fork": false,
-      "archived": false,
-      "hasIssues": true,
-      "changelog": null,
-      "releases": [
-        {
-          "tag": "1.6",
-          "title": "1.6",
-          "date": "2023-12-17T16:38:40Z",
-          "url": "https://github.com/SawaMEN/MBpostel/releases/tag/1.6",
-          "preview": false,
-          "notes": "Inital Release",
-          "assets": [
-            {
-              "name": "Release.zip",
-              "url": "https://github.com/SawaMEN/MBpostel/releases/download/1.6/Release.zip",
-              "bytes": 617563
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "MBpostel_updater",
-      "description": "MayBe Postel Update",
-      "url": "https://github.com/SawaMEN/MBpostel_updater",
-      "branch": "main",
-      "language": "",
-      "pushed": "2023-12-17T16:58:35Z",
-      "fork": false,
-      "archived": false,
-      "hasIssues": true,
-      "changelog": "https://github.com/SawaMEN/MBpostel_updater/blob/main/changelog.txt",
-      "releases": [
-        {
-          "tag": "1.6",
-          "title": "1.6",
-          "date": "2023-12-17T13:32:43Z",
-          "url": "https://github.com/SawaMEN/MBpostel_updater/releases/tag/1.6",
-          "preview": false,
-          "notes": "minnor fix",
-          "assets": [
-            {
-              "name": "update.zip",
-              "url": "https://github.com/SawaMEN/MBpostel_updater/releases/download/1.6/update.zip",
-              "bytes": 318380
-            }
-          ]
-        },
-        {
-          "tag": "1.5",
-          "title": "1.5",
-          "date": "2023-12-17T10:14:31Z",
-          "url": "https://github.com/SawaMEN/MBpostel_updater/releases/tag/1.5",
-          "preview": false,
-          "notes": "Максимум увеличен до 1000",
-          "assets": [
-            {
-              "name": "update.zip",
-              "url": "https://github.com/SawaMEN/MBpostel_updater/releases/download/1.5/update.zip",
-              "bytes": 19761
-            }
-          ]
-        },
-        {
-          "tag": "1.4",
-          "title": "1.4",
-          "date": "2023-12-17T08:02:03Z",
-          "url": "https://github.com/SawaMEN/MBpostel_updater/releases/tag/1.4",
-          "preview": false,
-          "notes": "Добавлен брак",
-          "assets": [
-            {
-              "name": "update.zip",
-              "url": "https://github.com/SawaMEN/MBpostel_updater/releases/download/1.4/update.zip",
-              "bytes": 304931
-            }
-          ]
-        },
-        {
-          "tag": "1.3",
-          "title": "1.3",
-          "date": "2023-12-07T14:53:28Z",
-          "url": "https://github.com/SawaMEN/MBpostel_updater/releases/tag/1.3",
-          "preview": false,
-          "notes": "Новая версия!\n\nСписок изменений:\nПеренос функции \"всего\"\nМелкие изменения \"акта\"\nДобавлены \"быстрые действия\"\nУказана версия программы\nДобавлен \"Лог\"",
-          "assets": [
-            {
-              "name": "update.zip",
-              "url": "https://github.com/SawaMEN/MBpostel_updater/releases/download/1.3/update.zip",
-              "bytes": 575594
-            }
-          ]
-        },
-        {
-          "tag": "1.2",
-          "title": "1.2",
-          "date": "2023-11-06T09:49:42Z",
-          "url": "https://github.com/SawaMEN/MBpostel_updater/releases/tag/1.2",
-          "preview": false,
-          "notes": "Fix Update",
-          "assets": [
-            {
-              "name": "update.zip",
-              "url": "https://github.com/SawaMEN/MBpostel_updater/releases/download/1.2/update.zip",
-              "bytes": 870730
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "multiserversubgen",
-      "description": "Комплексная система управления несколькими серверами 3X-UI/Xray с современным React интерфейсом.",
-      "url": "https://github.com/SawaMEN/multiserversubgen",
-      "branch": "main",
-      "language": "",
-      "pushed": "2026-03-01T04:22:17Z",
-      "fork": true,
-      "archived": false,
-      "hasIssues": false,
-      "changelog": null,
-      "releases": []
-    },
-    {
-      "name": "NVIDIA-patcher",
-      "description": "Adds 3D acceleration support for P106-090 / P106-100 / P104-100 / P104-101 / P102-100 / CMP 30HX / CMP 40HX / CMP 50HX / CMP 70HX / CMP 90HX / CMP 170HX mining cards as well as RTX 3060 3840SP, RTX 3080 Ti 20 GB, RTX 4070 10 GB, and L40 ES.",
-      "url": "https://github.com/SawaMEN/NVIDIA-patcher",
-      "branch": "master",
-      "language": "",
-      "pushed": "2026-01-07T00:51:56Z",
-      "fork": true,
-      "archived": false,
-      "hasIssues": false,
-      "changelog": null,
-      "releases": []
-    },
-    {
-      "name": "openwrt-passwall2",
-      "description": "",
-      "url": "https://github.com/SawaMEN/openwrt-passwall2",
-      "branch": "main",
-      "language": "",
-      "pushed": "2026-01-29T18:46:16Z",
-      "fork": true,
-      "archived": false,
-      "hasIssues": false,
-      "changelog": null,
-      "releases": []
-    },
-    {
-      "name": "podkop",
-      "description": "Dev podkop",
-      "url": "https://github.com/SawaMEN/podkop",
-      "branch": "main",
-      "language": "",
-      "pushed": "2026-01-29T07:03:41Z",
-      "fork": true,
-      "archived": false,
-      "hasIssues": false,
-      "changelog": null,
-      "releases": []
+      ],
+      "owner": "SawaMEN"
     },
     {
       "name": "Polaris-FlashTool",
@@ -902,33 +698,8 @@
             }
           ]
         }
-      ]
-    },
-    {
-      "name": "SharX",
-      "description": "Open beta testing of 3x-ui v3.0.0b. New architecture, node mode support, Docker-based deployment, and ongoing improvements. Feedback and bug reports are welcome.",
-      "url": "https://github.com/SawaMEN/SharX",
-      "branch": "main",
-      "language": "",
-      "pushed": "2026-01-29T23:51:51Z",
-      "fork": true,
-      "archived": false,
-      "hasIssues": false,
-      "changelog": null,
-      "releases": []
-    },
-    {
-      "name": "test001",
-      "description": "Testing exerciseexercise",
-      "url": "https://github.com/SawaMEN/test001",
-      "branch": "master",
-      "language": "C#",
-      "pushed": "2022-05-29T04:25:58Z",
-      "fork": false,
-      "archived": false,
-      "hasIssues": true,
-      "changelog": null,
-      "releases": []
+      ],
+      "owner": "SawaMEN"
     },
     {
       "name": "vacuumhub",
@@ -1067,7 +838,8 @@
             }
           ]
         }
-      ]
+      ],
+      "owner": "SawaMEN"
     },
     {
       "name": "VetrOFF-Client",
@@ -1080,7 +852,8 @@
       "archived": false,
       "hasIssues": true,
       "changelog": null,
-      "releases": []
+      "releases": [],
+      "owner": "SawaMEN"
     },
     {
       "name": "VetrOFF-Core",
@@ -1334,7 +1107,8 @@
             }
           ]
         }
-      ]
+      ],
+      "owner": "SawaMEN"
     },
     {
       "name": "VetroffProxy",
@@ -1393,68 +1167,32 @@
             }
           ]
         }
-      ]
+      ],
+      "owner": "SawaMEN"
     },
     {
-      "name": "VPN_bot_for_3X-UI",
-      "description": "",
-      "url": "https://github.com/SawaMEN/VPN_bot_for_3X-UI",
+      "name": "VK-Patch",
+      "owner": "RedGreenBOX",
+      "description": "Локальный инструмент анализа и модификации Android-приложений с интерфейсами macOS и Android.",
+      "url": "https://github.com/RedGreenBOX/VK-Patch",
       "branch": "main",
       "language": "",
-      "pushed": "2026-01-28T13:33:44Z",
-      "fork": true,
+      "pushed": "2026-12-10T21:33:21Z",
+      "fork": false,
       "archived": false,
       "hasIssues": false,
       "changelog": null,
       "releases": []
     },
     {
-      "name": "xray-with-selfsni",
-      "description": "Инструкции по созданию по созданию своего VPN - proxy сервера на протоколе vless с собственным сайтом на сервере.",
-      "url": "https://github.com/SawaMEN/xray-with-selfsni",
+      "name": "band-screen",
+      "owner": "RedGreenBOX",
+      "description": "Русскоязычный циферблат Xiaomi Smart Band 9 с датой, погодой, зарядом и AOD.",
+      "url": "https://github.com/RedGreenBOX/band-screen",
       "branch": "main",
       "language": "",
-      "pushed": "2026-02-01T08:30:09Z",
-      "fork": true,
-      "archived": false,
-      "hasIssues": false,
-      "changelog": null,
-      "releases": []
-    },
-    {
-      "name": "zapret",
-      "description": "DPI bypass multi platform",
-      "url": "https://github.com/SawaMEN/zapret",
-      "branch": "master",
-      "language": "C",
-      "pushed": "2026-11-29T22:16:42Z",
-      "fork": true,
-      "archived": false,
-      "hasIssues": false,
-      "changelog": null,
-      "releases": []
-    },
-    {
-      "name": "zapret-win-bundle",
-      "description": "zapret and blockcheck binary bundle for windows",
-      "url": "https://github.com/SawaMEN/zapret-win-bundle",
-      "branch": "master",
-      "language": "",
-      "pushed": "2026-01-22T11:58:46Z",
-      "fork": true,
-      "archived": false,
-      "hasIssues": false,
-      "changelog": null,
-      "releases": []
-    },
-    {
-      "name": "zapret2",
-      "description": "anti-dpi software",
-      "url": "https://github.com/SawaMEN/zapret2",
-      "branch": "master",
-      "language": "C",
-      "pushed": "2026-11-29T22:16:40Z",
-      "fork": true,
+      "pushed": "2026-12-09T06:35:26Z",
+      "fork": false,
       "archived": false,
       "hasIssues": false,
       "changelog": null,

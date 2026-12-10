@@ -112,5 +112,17 @@
   "zapret2": {
     "category": "Сеть",
     "summary": "Вторая версия набора инструментов для работы с DPI."
+  },
+  "RedGreenBOX/VK-Patch": {
+    "title": "VK Patch Studio",
+    "category": "Android",
+    "summary": "Локальный инструмент анализа и модификации Android-приложений с интерфейсами macOS и Android.",
+    "priority": 1
+  },
+  "RedGreenBOX/band-screen": {
+    "title": "Minimal RU — Smart Band 9",
+    "category": "Устройства",
+    "summary": "Русскоязычный циферблат Xiaomi Smart Band 9 с датой, погодой, зарядом и AOD.",
+    "priority": 4
   }
 }

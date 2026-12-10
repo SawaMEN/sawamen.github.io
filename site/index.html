@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Публичные проекты SawaMEN на GitHub. Описание, загрузки и история версий.">
+  <meta name="description" content="Публичные проекты SawaMEN и RedGreenBOX на GitHub. Описание, загрузки и история версий.">
   <meta name="theme-color" content="#10141c">
   <meta name="color-scheme" content="dark light">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27%2310141c%27/%3E%3Cpath d=%27M44 19H26a9 9 0 0 0 0 18h12a5 5 0 0 1 0 10H20%27 fill=%27none%27 stroke=%27%2388e3cc%27 stroke-width=%277%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
@@ -29,7 +29,7 @@
   <main class="frame">
     <div class="hero">
       <div class="hero-intro">
-        <div class="eyebrow"><span class="signal"></span> SawaMEN / Open source</div>
+        <div class="eyebrow"><span class="signal"></span> SawaMEN / RedGreenBOX</div>
         <h1>Софт. Инструменты.<br><span>Возможности.</span></h1>
         <p>Приложения для Android, сетевые инструменты, программы для восстановления устройств и другие проекты.</p>
         <div class="hero-actions"><a class="hero-link" href="#projects">Найти приложение <span aria-hidden="true">↓</span></a><a class="secondary-link" href="#updates">Новые версии →</a></div>
@@ -60,10 +60,10 @@
           <input id="search" type="search" placeholder="Поиск проектов" autocomplete="off">
         </label>
       </div>
-      <div class="catalog-controls"><div class="filters" role="group" aria-label="Тип проектов">
+      <div class="catalog-controls"><div class="filters" role="group" aria-label="Владелец и релизы">
         <button type="button" data-filter="all" aria-pressed="true">Все</button>
-        <button type="button" data-filter="originals" aria-pressed="false">Свои проекты</button>
-        <button type="button" data-filter="forks" aria-pressed="false">Форки</button>
+        <button type="button" data-filter="sawamen" aria-pressed="false">SawaMEN</button>
+        <button type="button" data-filter="redgreenbox" aria-pressed="false">RedGreenBOX</button>
         <button type="button" data-filter="releases" aria-pressed="false">Есть релизы</button>
       </div><div class="selects"><label class="sr-only" for="category-filter">Категория</label><select id="category-filter"><option value="">Все категории</option></select><label class="sr-only" for="sort-order">Сортировка</label><select id="sort-order"><option value="recommended">Рекомендуемые</option><option value="updated">По обновлению</option><option value="name">По названию</option></select></div></div>
       <div id="project-grid" class="project-grid" aria-label="Проекты"></div>
@@ -71,7 +71,7 @@
         <p>Проекты не найдены.</p>
         <button type="button" id="reset-search">Сбросить поиск</button>
       </div>
-      <noscript><p>Все проекты доступны <a href="https://github.com/SawaMEN?tab=repositories">в профиле GitHub</a>.</p></noscript>
+      <noscript><p>Все проекты доступны <a href="https://github.com/SawaMEN?tab=repositories">в профиле GitHub</a> и <a href="https://github.com/RedGreenBOX">RedGreenBOX</a>.</p></noscript>
     </section>
 
     <section class="section updates" id="updates" aria-labelledby="updates-heading">
@@ -88,7 +88,7 @@
   <footer class="frame site-footer">
     <a class="footer-brand" href="#top">SawaMEN</a>
     <span id="catalog-date"></span>
-    <a href="https://github.com/SawaMEN?tab=repositories">Репозитории на GitHub <span aria-hidden="true">↗</span></a>
+    <a href="https://github.com/SawaMEN?tab=repositories">SawaMEN ↗</a><a href="https://github.com/RedGreenBOX">RedGreenBOX ↗</a>
   </footer>
 
   <dialog id="project-dialog" class="project-dialog" aria-labelledby="project-title">

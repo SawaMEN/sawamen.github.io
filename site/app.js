@@ -17,7 +17,7 @@ const projects = catalog.projects
     category: project.editorial.category || "",
     summary: project.editorial.summary || project.description,
     priority: project.editorial.priority ?? Number.MAX_SAFE_INTEGER,
-    slug: project.name.toLowerCase(),
+    slug: (project.owner.toLowerCase() === "sawamen" ? project.name : project.owner + ":" + project.name).toLowerCase(),
   }))
   .sort((left, right) =>
     Number(left.fork) - Number(right.fork)
@@ -88,6 +88,7 @@ function projectHash(project, release) {
 
 function categoryText(project) {
   return [
+    project.owner,
     project.category,
     project.language,
     project.fork ? "Форк" : "",
@@ -161,8 +162,8 @@ function normalize(text) {
 function renderProjects() {
   const words = normalize(search.value).split(/\s+/).filter(Boolean);
   const visible = projects.filter((project) => {
-    if (filter === "forks" && !project.fork) return false;
-    if (filter === "originals" && project.fork) return false;
+    if (filter === "sawamen" && project.owner.toLowerCase() !== "sawamen") return false;
+    if (filter === "redgreenbox" && project.owner.toLowerCase() !== "redgreenbox") return false;
     if (filter === "releases" && !project.releases.length) return false;
     if (categoryFilter.value && categoryFilter.value !== project.category) return false;
     const text = normalize([project.name, project.title, categoryText(project), project.summary].join(" "));
@@ -327,6 +328,7 @@ function showProject(project, tag) {
   byId("project-category").textContent = categoryText(project);
   byId("project-summary").textContent = project.summary;
   const links = [link("Код на GitHub ↗", project.url)];
+  if (project.owner.toLowerCase() === "redgreenbox" && !project.releases.length) links.push(link("Релизы на GitHub ↗", project.url + "/releases"));
   if (project.releases.length) links.push(link("Все релизы ↗", project.url + "/releases"));
   if (project.changelog) links.push(link("Файл журнала ↗", project.changelog));
   links.push(link("Коммиты ↗", project.url + "/commits/" + encodeURIComponent(project.branch)));
