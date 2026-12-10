@@ -38,7 +38,7 @@ function setTheme(theme) {
   document.documentElement.dataset.theme = theme;
   themeButton.textContent = theme === "dark" ? "☼" : "☾";
   themeButton.setAttribute("aria-label", theme === "dark" ? "Светлая тема" : "Тёмная тема");
-  document.querySelector('meta[name="theme-color"]').content = theme === "dark" ? "#10141c" : "#f4f6f8";
+  document.querySelector('meta[name="theme-color"]').content = theme === "dark" ? "#111a2c" : "#f4f6fa";
 }
 setTheme(savedTheme === "light" || savedTheme === "dark" ? savedTheme : mediaTheme.matches ? "dark" : "light");
 themeButton.addEventListener("click", () => {
@@ -373,6 +373,14 @@ function syncLocation() {
 }
 
 search.addEventListener("input", renderProjects);
+byId("quick-search").addEventListener("click", () => search.focus({preventScroll:true}));
+document.addEventListener("keydown", event => {
+  if (event.key === "/" && !event.ctrlKey && !event.metaKey && !event.altKey && !dialog.open && !event.target.matches?.("input,textarea,select,[contenteditable=true]")) {
+    event.preventDefault();
+    byId("projects").scrollIntoView({block:"start"});
+    search.focus({preventScroll:true});
+  }
+});
 categoryFilter.addEventListener("change", renderProjects);
 sortOrder.addEventListener("change", renderProjects);
 for (const button of filters) {
