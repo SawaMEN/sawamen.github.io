@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Публичные проекты SawaMEN на GitHub. Описание, загрузки и история версий.">
+  <meta name="theme-color" content="#f7f8fc">
+  <title>SawaMEN — проекты и релизы</title>
+  <style data-styles></style>
+</head>
+<body>
+  <a class="skip-link" href="#projects">Перейти к проектам</a>
+  <header class="site-header" id="top">
+    <div class="frame header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span>SawaMEN</span>
+      </a>
+      <nav class="site-nav" aria-label="Навигация по сайту">
+        <a href="#projects">Проекты</a>
+        <a href="#updates">Обновления</a>
+      </nav>
+      <a class="github-link" href="https://github.com/SawaMEN">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main class="frame">
+    <div class="hero">
+      <div class="hero-intro">
+        <h1>Проекты<br>и релизы<span>.</span></h1>
+        <p>Приложения и утилиты для Android, сетей<br class="desktop-break"> и восстановления устройств.</p>
+        <a class="hero-link" href="#projects">Открыть каталог <span aria-hidden="true">↓</span></a>
+      </div>
+      <aside class="featured" id="featured" aria-label="Свежий релиз" hidden>
+        <div class="featured-meta">
+          <span class="featured-label">Свежий релиз</span>
+          <time id="featured-date"></time>
+        </div>
+        <div class="featured-content">
+          <div class="featured-title" id="featured-title"></div>
+          <p id="featured-description"></p>
+        </div>
+        <a class="featured-link" id="featured-link" href="#updates">Что изменилось <span aria-hidden="true">→</span></a>
+      </aside>
+    </div>
+
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="section-heading">
+        <div>
+          <h2 id="projects-heading">Каталог</h2>
+          <p class="section-caption" id="project-count" aria-live="polite"></p>
+        </div>
+        <label class="search">
+          <span class="search-icon" aria-hidden="true"></span>
+          <span class="sr-only">Поиск проектов</span>
+          <input id="search" type="search" placeholder="Поиск проектов" autocomplete="off">
+        </label>
+      </div>
+      <div class="filters" role="group" aria-label="Тип проектов">
+        <button type="button" data-filter="all" aria-pressed="true">Все</button>
+        <button type="button" data-filter="originals" aria-pressed="false">Свои проекты</button>
+        <button type="button" data-filter="forks" aria-pressed="false">Форки</button>
+      </div>
+      <div id="project-grid" class="project-grid" aria-label="Проекты"></div>
+      <div class="empty" id="empty" hidden>
+        <p>Проекты не найдены.</p>
+        <button type="button" id="reset-search">Сбросить поиск</button>
+      </div>
+      <noscript><p>Все проекты доступны <a href="https://github.com/SawaMEN?tab=repositories">в профиле GitHub</a>.</p></noscript>
+    </section>
+
+    <section class="section updates" id="updates" aria-labelledby="updates-heading">
+      <div class="section-heading">
+        <div>
+          <h2 id="updates-heading">Последние релизы</h2>
+          <p class="section-caption">История версий и файлы для скачивания</p>
+        </div>
+      </div>
+      <ul class="release-list" id="release-list"></ul>
+    </section>
+  </main>
+
+  <footer class="frame site-footer">
+    <a class="footer-brand" href="#top">SawaMEN</a>
+    <span id="catalog-date"></span>
+    <a href="https://github.com/SawaMEN?tab=repositories">Репозитории на GitHub <span aria-hidden="true">↗</span></a>
+  </footer>
+
+  <dialog id="project-dialog" class="project-dialog" aria-labelledby="project-title">
+    <div class="dialog-inner">
+      <form method="dialog" class="dialog-close">
+        <button type="submit" class="icon-button" aria-label="Закрыть" autofocus>×</button>
+      </form>
+      <p class="category" id="project-category"></p>
+      <h2 id="project-title"></h2>
+      <p class="dialog-summary" id="project-summary"></p>
+      <div class="dialog-links" id="project-links"></div>
+      <section class="dialog-versions" aria-labelledby="versions-heading">
+        <h3 id="versions-heading">История изменений</h3>
+        <div id="project-versions"></div>
+      </section>
+    </div>
+  </dialog>
+
+  <script type="application/json" id="catalog"></script>
+  <script data-app></script>
+</body>
+</html>

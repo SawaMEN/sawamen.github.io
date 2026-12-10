@@ -1,0 +1,1464 @@
+{
+  "updatedAt": "2026-12-10T21:01:36+00:00",
+  "projects": [
+    {
+      "name": "3x-ui",
+      "description": "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, Telemt, AmneziaWG, vk-turn-proxy)",
+      "url": "https://github.com/SawaMEN/3x-ui",
+      "branch": "main",
+      "language": "Go",
+      "pushed": "2026-12-08T13:26:23Z",
+      "fork": false,
+      "archived": false,
+      "hasIssues": false,
+      "changelog": null,
+      "releases": [
+        {
+          "tag": "v3.9.8",
+          "title": "v3.9.8",
+          "date": "2026-10-01T20:57:43Z",
+          "url": "https://github.com/SawaMEN/3x-ui/releases/tag/v3.9.8",
+          "preview": false,
+          "notes": "## What's Changed\n* Merge telemt user profiles by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/124\n* Fix Hiddify subscriptions using generic subscription port by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/126\n* Merge client traffic accounting fixes by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/127\n* test: trim redundant coverage by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/129\n* fix(singbox): allow large geosite routing categories by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/130\n* fix(nodes): support sing-box core on remote nodes by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/131\n* Fix dashboard loading spinner position by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/132\n* Gateway Mode by @FellzAndlat in https://github.com/SawaMEN/3x-ui/pull/135\n* Merge firewall backend support into main by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/136\n* fix: harden gateway mode state handling by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/137\n* feat(telemt): add subscription proxy toggle by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/139\n* fix: repair CI compilation and frontend test checks by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/141\n* fix(telemt): synchronize personal proxies for all subscriptions by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/142\n* feat: add Gateway Mode controls to GUI by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/140\n* feat: add sing-box gateway mode by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/143\n* fix(gateway): recover partial sing-box Gateway state by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/144\n* fix(nodes): don't show mirrored sing-box version as Xray by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/145\n\n## New Contributors\n* @FellzAndlat made their first contribution in https://github.com/SawaMEN/3x-ui/pull/135\n\n**Full Changelog**: https://github.com/SawaMEN/3x-ui/compare/v3.9.7...v3.9.8",
+          "assets": [
+            {
+              "name": "x-ui-linux-amd64.tar.gz",
+              "url": "https://github.com/SawaMEN/3x-ui/releases/download/v3.9.8/x-ui-linux-amd64.tar.gz",
+              "bytes": 99332873
+            },
+            {
+              "name": "x-ui-linux-amd64.tar.gz.sha256",
+              "url": "https://github.com/SawaMEN/3x-ui/releases/download/v3.9.8/x-ui-linux-amd64.tar.gz.sha256",
+              "bytes": 90
+            },
+            {
+              "name": "x-ui-linux-arm64.tar.gz",
+              "url": "https://github.com/SawaMEN/3x-ui/releases/download/v3.9.8/x-ui-linux-arm64.tar.gz",
+              "bytes": 93181597
+            },
+            {
+              "name": "x-ui-linux-arm64.tar.gz.sha256",
+              "url": "https://github.com/SawaMEN/3x-ui/releases/download/v3.9.8/x-ui-linux-arm64.tar.gz.sha256",
+              "bytes": 90
+            }
+          ]
+        },
+        {
+          "tag": "v3.9.7",
+          "title": "v3.9.7",
+          "date": "2026-09-29T13:11:17Z",
+          "url": "https://github.com/SawaMEN/3x-ui/releases/tag/v3.9.7",
+          "preview": false,
+          "notes": "## What's Changed\n* Fix generated Hiddify subscription route through Telemt by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/96\n* Keep Hiddify subscription URLs per imported user by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/97\n* Show semantic version in stable release builds by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/98\n* Skip unused Hiddify setup account during user migration by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/99\n* Select Hiddify users during migration and derive domain automatically by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/100\n* Refresh Hiddify subscription proxy after port change and panel restart by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/101\n* Fix Hiddify subscriptions independent of main sub port by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/103\n* fix: repair x-ui CLI menu operations by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/104\n* test: align Telemt Hiddify routes with panel port by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/105\n* Preserve traffic deltas across sing-box and shared users by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/106\n* Retry Xray traffic after database write failures by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/108\n* Count TUIC traffic per user with native sing-box inbound by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/109\n* ci: harden Go tests against transient dependency failures by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/110\n* Fix imported Hiddify subscription URLs to always use HTTPS 443 by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/111\n* Fix Sudoku install on separate /tmp filesystem by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/112\n* fix: aggregate client traffic from all sources by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/116\n* fix: keep legacy Hiddify subscription URLs on HTTPS 443 by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/117\n* fix: calculate client speed from actual sampling interval by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/118\n* feat: add automated firewall manager by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/115\n* feat: add firewall page to sidebar by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/119\n* refactor: remove Xray firewall launcher by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/120\n* fix: repair firewall frontend loading by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/121\n* Support Xray geoip and geosite .dat routing when switching to sing-box by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/123\n* feat: add firewall ping control by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/122\n* Release 3.9.7 with sing-box routing fix by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/125\n\n\n**Full Changelog**: https://github.com/SawaMEN/3x-ui/compare/v3.9.6...v3.9.7",
+          "assets": [
+            {
+              "name": "x-ui-linux-amd64.tar.gz",
+              "url": "https://github.com/SawaMEN/3x-ui/releases/download/v3.9.7/x-ui-linux-amd64.tar.gz",
+              "bytes": 104496694
+            },
+            {
+              "name": "x-ui-linux-amd64.tar.gz.sha256",
+              "url": "https://github.com/SawaMEN/3x-ui/releases/download/v3.9.7/x-ui-linux-amd64.tar.gz.sha256",
+              "bytes": 90
+            },
+            {
+              "name": "x-ui-linux-arm64.tar.gz",
+              "url": "https://github.com/SawaMEN/3x-ui/releases/download/v3.9.7/x-ui-linux-arm64.tar.gz",
+              "bytes": 97840046
+            },
+            {
+              "name": "x-ui-linux-arm64.tar.gz.sha256",
+              "url": "https://github.com/SawaMEN/3x-ui/releases/download/v3.9.7/x-ui-linux-arm64.tar.gz.sha256",
+              "bytes": 90
+            }
+          ]
+        },
+        {
+          "tag": "v3.9.6",
+          "title": "v3.9.6",
+          "date": "2026-09-27T20:51:37Z",
+          "url": "https://github.com/SawaMEN/3x-ui/releases/tag/v3.9.6",
+          "preview": false,
+          "notes": "## What's Changed\n* Restore missing Sudoku links in subscriptions by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/74\n* Explain occupied core ports in dashboard notifications by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/75\n* Импорт пользователей из резервной копии Hiddify by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/76\n* Исправить проверку API маршрутов и линтер фронтенда by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/77\n* Fix Mieru client connectivity and subscription import by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/78\n* Preserve legacy Hiddify subscription URLs on import by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/79\n* Fix Mieru links in subscriptions by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/80\n* Make Hiddify restore domain-independent by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/82\n* Fix subscription link normalization by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/84\n* Ensure Hiddify proxy path is restored dynamically by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/86\n* Extend Hiddify restore path compatibility by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/87\n* Fix Mieru subscription handshake and Hiddify user restore by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/88\n* Fix Mieru runtime and automatic client updates by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/89\n* Persist Hiddify subscription URL after user import by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/90\n* Repair Telemt updater permissions on installed panels by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/91\n* Repair migrated Hiddify subscription URLs by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/92\n* Repair stale /subs/ URLs after Hiddify import by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/93\n* Fix panic when updating local Mieru settings by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/94\n* Route imported Hiddify subscriptions through Telemt Nginx by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/95\n\n\n**Full Changelog**: https://github.com/SawaMEN/3x-ui/compare/v3.9.5...v3.9.6",
+          "assets": [
+            {
+              "name": "x-ui-linux-amd64.tar.gz",
+              "url": "https://github.com/SawaMEN/3x-ui/releases/download/v3.9.6/x-ui-linux-amd64.tar.gz",
+              "bytes": 104424871
+            },
+            {
+              "name": "x-ui-linux-amd64.tar.gz.sha256",
+              "url": "https://github.com/SawaMEN/3x-ui/releases/download/v3.9.6/x-ui-linux-amd64.tar.gz.sha256",
+              "bytes": 90
+            },
+            {
+              "name": "x-ui-linux-arm64.tar.gz",
+              "url": "https://github.com/SawaMEN/3x-ui/releases/download/v3.9.6/x-ui-linux-arm64.tar.gz",
+              "bytes": 97772432
+            },
+            {
+              "name": "x-ui-linux-arm64.tar.gz.sha256",
+              "url": "https://github.com/SawaMEN/3x-ui/releases/download/v3.9.6/x-ui-linux-arm64.tar.gz.sha256",
+              "bytes": 90
+            }
+          ]
+        },
+        {
+          "tag": "v3.9.5",
+          "title": "v3.9.5",
+          "date": "2026-09-27T10:30:48Z",
+          "url": "https://github.com/SawaMEN/3x-ui/releases/tag/v3.9.5",
+          "preview": false,
+          "notes": "## What's Changed\n* fix: remove unused package version variable by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/50\n* feat: add SharX-inspired templates, routing, sessions and UX by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/45\n* Port sing-box empty-user fix to main by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/52\n* Port up changes to main by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/53\n* Remove templates feature by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/54\n* fix(singbox): harden inbound translation by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/56\n* Fix protocol inbounds, subscriptions, and Telemt WEB Proxy by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/60\n* Fix WEB Proxy and ShadowTLS subscriptions; bump 3.9.5 by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/61\n* Fix ShadowTLS display and transport in Hiddify subscriptions by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/62\n* Keep ShadowTLS nodes visible in mixed Hiddify subscriptions by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/63\n* Match Hiddify Panel ShadowTLS over Shadowsocks 2022 by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/64\n* Align ShadowTLS SNI handling with official documentation by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/65\n* Show ShadowTLS as a Shadowsocks transport by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/66\n* Add ShadowTLS transport to supported TCP inbounds by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/67\n* Simplify ShadowTLS setup for compatible TCP protocols by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/68\n* Show Sudoku links separately in client views by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/69\n* Keep Sudoku sidecar out of sing-box inbounds by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/70\n* Offer optional full Linux package checks and upgrades by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/71\n* Make Arch full-upgrade scope explicit by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/72\n* Fix ShadowTLS test and restricted UDP test runs by @SawaMEN in https://github.com/SawaMEN/3x-ui/pull/73\n\n\n**Full Changelog**: https://github.com/SawaMEN/3x-ui/compare/v3.9.4...v3.9.5",
+          "assets": [
+            {
+              "name": "x-ui-linux-amd64.tar.gz",
+              "url": "https://github.com/SawaMEN/3x-ui/releases/download/v3.9.5/x-ui-linux-amd64.tar.gz",
+              "bytes": 104236069
+            },
+            {
+              "name": "x-ui-linux-amd64.tar.gz.sha256",
+              "url": "https://github.com/SawaMEN/3x-ui/releases/download/v3.9.5/x-ui-linux-amd64.tar.gz.sha256",
+              "bytes": 90
+            },
+            {
+              "name": "x-ui-linux-arm64.tar.gz",
+              "url": "https://github.com/SawaMEN/3x-ui/releases/download/v3.9.5/x-ui-linux-arm64.tar.gz",
+              "bytes": 97599573
+            },
+            {
+              "name": "x-ui-linux-arm64.tar.gz.sha256",
+              "url": "https://github.com/SawaMEN/3x-ui/releases/download/v3.9.5/x-ui-linux-arm64.tar.gz.sha256",
+              "bytes": 90
+            }
+          ]
+        },
+        {
+          "tag": "dev-latest",
+          "title": "Dev build 6cfbdd18",
+          "date": "2026-09-21T17:16:14Z",
+          "url": "https://github.com/SawaMEN/3x-ui/releases/tag/dev-latest",
+          "preview": true,
+          "notes": "Rolling development build from main. commit=6cfbdd188f9cee287c0d84de6b9ac4b44dad096a",
+          "assets": [
+            {
+              "name": "x-ui-linux-amd64.tar.gz",
+              "url": "https://github.com/SawaMEN/3x-ui/releases/download/dev-latest/x-ui-linux-amd64.tar.gz",
+              "bytes": 138408704
+            },
+            {
+              "name": "x-ui-linux-amd64.tar.gz.sha256",
+              "url": "https://github.com/SawaMEN/3x-ui/releases/download/dev-latest/x-ui-linux-amd64.tar.gz.sha256",
+              "bytes": 90
+            },
+            {
+              "name": "x-ui-linux-arm64.tar.gz",
+              "url": "https://github.com/SawaMEN/3x-ui/releases/download/dev-latest/x-ui-linux-arm64.tar.gz",
+              "bytes": 129422489
+            },
+            {
+              "name": "x-ui-linux-arm64.tar.gz.sha256",
+              "url": "https://github.com/SawaMEN/3x-ui/releases/download/dev-latest/x-ui-linux-arm64.tar.gz.sha256",
+              "bytes": 90
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AI-bot",
+      "description": "",
+      "url": "https://github.com/SawaMEN/AI-bot",
+      "branch": "main",
+      "language": "Go",
+      "pushed": "2026-11-29T22:17:23Z",
+      "fork": false,
+      "archived": false,
+      "hasIssues": true,
+      "changelog": null,
+      "releases": [
+        {
+          "tag": "go-v1.6.0",
+          "title": "AI-bot Go v1.6.0",
+          "date": "2026-11-04T21:13:21Z",
+          "url": "https://github.com/SawaMEN/AI-bot/releases/tag/go-v1.6.0",
+          "preview": false,
+          "notes": "AI-bot v1.6.0: free keyless AI services auto-enabled; VK admin-only menu manages providers, models, context, limits, and VK settings. Linux amd64 and arm64; settings and history preserved.",
+          "assets": [
+            {
+              "name": "ai-bot-linux-amd64",
+              "url": "https://github.com/SawaMEN/AI-bot/releases/download/go-v1.6.0/ai-bot-linux-amd64",
+              "bytes": 14700704
+            },
+            {
+              "name": "ai-bot-linux-arm64",
+              "url": "https://github.com/SawaMEN/AI-bot/releases/download/go-v1.6.0/ai-bot-linux-arm64",
+              "bytes": 13893792
+            },
+            {
+              "name": "ai-bot-update",
+              "url": "https://github.com/SawaMEN/AI-bot/releases/download/go-v1.6.0/ai-bot-update",
+              "bytes": 5035
+            },
+            {
+              "name": "sha256sums.txt",
+              "url": "https://github.com/SawaMEN/AI-bot/releases/download/go-v1.6.0/sha256sums.txt",
+              "bytes": 250
+            }
+          ]
+        },
+        {
+          "tag": "go-v1.5.15",
+          "title": "AI-bot Go v1.5.10",
+          "date": "2026-11-04T20:10:02Z",
+          "url": "https://github.com/SawaMEN/AI-bot/releases/tag/go-v1.5.15",
+          "preview": false,
+          "notes": "Native Go AI-bot. Linux amd64 and arm64, SQLite migration compatible with Python. Settings are kept. Free-provider availability depends on their API.",
+          "assets": [
+            {
+              "name": "ai-bot-linux-amd64",
+              "url": "https://github.com/SawaMEN/AI-bot/releases/download/go-v1.5.15/ai-bot-linux-amd64",
+              "bytes": 14614688
+            },
+            {
+              "name": "ai-bot-linux-arm64",
+              "url": "https://github.com/SawaMEN/AI-bot/releases/download/go-v1.5.15/ai-bot-linux-arm64",
+              "bytes": 13828256
+            },
+            {
+              "name": "ai-bot-update",
+              "url": "https://github.com/SawaMEN/AI-bot/releases/download/go-v1.5.15/ai-bot-update",
+              "bytes": 5035
+            },
+            {
+              "name": "sha256sums.txt",
+              "url": "https://github.com/SawaMEN/AI-bot/releases/download/go-v1.5.15/sha256sums.txt",
+              "bytes": 250
+            }
+          ]
+        },
+        {
+          "tag": "go-v1.5.13",
+          "title": "AI-bot Go v1.5.10",
+          "date": "2026-10-31T21:46:36Z",
+          "url": "https://github.com/SawaMEN/AI-bot/releases/tag/go-v1.5.13",
+          "preview": false,
+          "notes": "Native Go AI-bot. Linux amd64 and arm64, SQLite migration compatible with Python. Settings are kept. Free-provider availability depends on their API.",
+          "assets": [
+            {
+              "name": "ai-bot-linux-amd64",
+              "url": "https://github.com/SawaMEN/AI-bot/releases/download/go-v1.5.13/ai-bot-linux-amd64",
+              "bytes": 14553248
+            },
+            {
+              "name": "ai-bot-linux-arm64",
+              "url": "https://github.com/SawaMEN/AI-bot/releases/download/go-v1.5.13/ai-bot-linux-arm64",
+              "bytes": 13762720
+            },
+            {
+              "name": "ai-bot-update",
+              "url": "https://github.com/SawaMEN/AI-bot/releases/download/go-v1.5.13/ai-bot-update",
+              "bytes": 5035
+            },
+            {
+              "name": "sha256sums.txt",
+              "url": "https://github.com/SawaMEN/AI-bot/releases/download/go-v1.5.13/sha256sums.txt",
+              "bytes": 250
+            }
+          ]
+        },
+        {
+          "tag": "go-v1.5.12",
+          "title": "AI-bot Go v1.5.10",
+          "date": "2026-10-31T20:34:16Z",
+          "url": "https://github.com/SawaMEN/AI-bot/releases/tag/go-v1.5.12",
+          "preview": false,
+          "notes": "Native Go AI-bot. Linux amd64 and arm64, SQLite migration compatible with Python. Settings are kept. Free-provider availability depends on their API.",
+          "assets": [
+            {
+              "name": "ai-bot-linux-amd64",
+              "url": "https://github.com/SawaMEN/AI-bot/releases/download/go-v1.5.12/ai-bot-linux-amd64",
+              "bytes": 14528672
+            },
+            {
+              "name": "ai-bot-linux-arm64",
+              "url": "https://github.com/SawaMEN/AI-bot/releases/download/go-v1.5.12/ai-bot-linux-arm64",
+              "bytes": 13762720
+            },
+            {
+              "name": "ai-bot-update",
+              "url": "https://github.com/SawaMEN/AI-bot/releases/download/go-v1.5.12/ai-bot-update",
+              "bytes": 5035
+            },
+            {
+              "name": "sha256sums.txt",
+              "url": "https://github.com/SawaMEN/AI-bot/releases/download/go-v1.5.12/sha256sums.txt",
+              "bytes": 250
+            }
+          ]
+        },
+        {
+          "tag": "go-v1.5.9",
+          "title": "AI-bot Go v1.5.9",
+          "date": "2026-10-31T07:11:52Z",
+          "url": "https://github.com/SawaMEN/AI-bot/releases/tag/go-v1.5.9",
+          "preview": false,
+          "notes": "Native Go AI-bot. Linux amd64 and arm64, SQLite migration compatible with Python. Settings are kept. Free-provider availability depends on their API.",
+          "assets": [
+            {
+              "name": "ai-bot-linux-amd64",
+              "url": "https://github.com/SawaMEN/AI-bot/releases/download/go-v1.5.9/ai-bot-linux-amd64",
+              "bytes": 14524576
+            },
+            {
+              "name": "ai-bot-linux-arm64",
+              "url": "https://github.com/SawaMEN/AI-bot/releases/download/go-v1.5.9/ai-bot-linux-arm64",
+              "bytes": 13762720
+            },
+            {
+              "name": "ai-bot-update",
+              "url": "https://github.com/SawaMEN/AI-bot/releases/download/go-v1.5.9/ai-bot-update",
+              "bytes": 5035
+            },
+            {
+              "name": "sha256sums.txt",
+              "url": "https://github.com/SawaMEN/AI-bot/releases/download/go-v1.5.9/sha256sums.txt",
+              "bytes": 250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "b4",
+      "description": "Network packet processor with a friendly UI for circumventing Deep Packet Inspection (DPI) systems.",
+      "url": "https://github.com/SawaMEN/b4",
+      "branch": "main",
+      "language": "Go",
+      "pushed": "2026-09-22T16:06:54Z",
+      "fork": true,
+      "archived": false,
+      "hasIssues": false,
+      "changelog": "https://github.com/SawaMEN/b4/blob/main/changelog.md",
+      "releases": []
+    },
+    {
+      "name": "boosty_downloader",
+      "description": "",
+      "url": "https://github.com/SawaMEN/boosty_downloader",
+      "branch": "main",
+      "language": "Go",
+      "pushed": "2026-11-29T22:19:33Z",
+      "fork": false,
+      "archived": false,
+      "hasIssues": true,
+      "changelog": null,
+      "releases": [
+        {
+          "tag": "dev",
+          "title": "dev",
+          "date": "2026-11-28T21:21:20Z",
+          "url": "https://github.com/SawaMEN/boosty_downloader/releases/tag/dev",
+          "preview": true,
+          "notes": "Development build from successful CI: 878bc0b47661a9953fc55cb5c94c581379f4439d. Database maintenance is built in: boosty-downloader dbcheck --help. Back up your data before upgrading.",
+          "assets": [
+            {
+              "name": "boosty-downloader-linux-amd64",
+              "url": "https://github.com/SawaMEN/boosty_downloader/releases/download/dev/boosty-downloader-linux-amd64",
+              "bytes": 14348440
+            },
+            {
+              "name": "boosty-downloader-linux-arm64",
+              "url": "https://github.com/SawaMEN/boosty_downloader/releases/download/dev/boosty-downloader-linux-arm64",
+              "bytes": 13631640
+            },
+            {
+              "name": "SHA256SUMS",
+              "url": "https://github.com/SawaMEN/boosty_downloader/releases/download/dev/SHA256SUMS",
+              "bytes": 499
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Firewall-UI",
+      "description": "",
+      "url": "https://github.com/SawaMEN/Firewall-UI",
+      "branch": "main",
+      "language": "Go",
+      "pushed": "2026-11-29T22:17:16Z",
+      "fork": false,
+      "archived": false,
+      "hasIssues": true,
+      "changelog": null,
+      "releases": [
+        {
+          "tag": "dev",
+          "title": "Firewall-UI Dev",
+          "date": "2026-11-29T22:17:16Z",
+          "url": "https://github.com/SawaMEN/Firewall-UI/releases/tag/dev",
+          "preview": true,
+          "notes": "Verified build from commit f1525cad8fb3c00d78b29ba9e8c9a9bc586bb37c.",
+          "assets": [
+            {
+              "name": "firewall-ui-docker-linux-amd64.tar.gz",
+              "url": "https://github.com/SawaMEN/Firewall-UI/releases/download/dev/firewall-ui-docker-linux-amd64.tar.gz",
+              "bytes": 23571330
+            },
+            {
+              "name": "firewall-ui-docker-linux-arm64.tar.gz",
+              "url": "https://github.com/SawaMEN/Firewall-UI/releases/download/dev/firewall-ui-docker-linux-arm64.tar.gz",
+              "bytes": 22820734
+            },
+            {
+              "name": "firewall-ui-linux-amd64",
+              "url": "https://github.com/SawaMEN/Firewall-UI/releases/download/dev/firewall-ui-linux-amd64",
+              "bytes": 9273528
+            },
+            {
+              "name": "firewall-ui-linux-arm64",
+              "url": "https://github.com/SawaMEN/Firewall-UI/releases/download/dev/firewall-ui-linux-arm64",
+              "bytes": 8716472
+            },
+            {
+              "name": "update.json",
+              "url": "https://github.com/SawaMEN/Firewall-UI/releases/download/dev/update.json",
+              "bytes": 1030
+            }
+          ]
+        },
+        {
+          "tag": "v1.4.1",
+          "title": "hotfix 1.4.1",
+          "date": "2026-10-23T13:15:48Z",
+          "url": "https://github.com/SawaMEN/Firewall-UI/releases/tag/v1.4.1",
+          "preview": false,
+          "notes": "**hotfix 1.4.1** — one consolidated commit and release after 1.4.0.\nIncludes all fixes previously published as 1.4.1–1.4.4, including the latest\nmanual TCP + UDP rule preservation. Superseded numbered releases are retired.\n\n- Preserve existing manual rules and their descriptions when reopening a port. Previously the port-access handler replaced custom or empty descriptions with “Открыт вручную”, splitting a paired TCP + UDP row after toggling one protocol.\n- Only create a default manual ALLOW when that protocol has no saved manual rule. Explicit manual-rule edits still update descriptions normally; closing a port keeps both saved manual entries.\n- Add regression tests for TCP/UDP/both reopen, empty/custom labels, settings reload, a missing peer protocol, explicit edits, and metadata preservation during real IPv4/IPv6 TCP/UDP DNAT close/reopen.\n- Verify the auxiliary FORWARD hook and all explicit INPUT/FORWARD closes after applying nftables rules; propagate readback errors and keep unverified snapshots out of the no-op cache.\n- Check marked advanced/container rule presence, order and terminal verdict after installation. Require an unchanged verified snapshot before presenting container protection as active or predicting nftables access.\n- Apply protected DNAT panel/SSH exceptions before advanced rules in access diagnostics, and pass the current request safety port to auxiliary policy generation.\n- Verify removal of owned nftables tables; reconcile lingering native rules when the saved switch is off after an interrupted disable.\n- Reject missing, null and malformed nftables ruleset arrays in traffic statistics; translate new diagnostics.\n- Extend kernel regressions with flushed-FORWARD status/diagnosis, protected DNAT prediction and interrupted-disable recovery. See `docs/audit-nftables-hotfix-1.4.1.md`.\n- Audit native nftables policy generation, live status, closes, rollback and container forwarding. See `docs/audit-nftables-hotfix-1.4.1.md` for confirmed defects, regression coverage and limits.\n- Verify active INPUT hook properties and exact kernel ALLOW entries; reject a successful command that did not install the expected native policy.\n- Keep frozen closed-port ALLOWs out of the live ruleset while preserving the service metadata needed to reopen them with auto-open disabled. Reconcile native policy even when automatic opening is off.\n- Require live INPUT/FORWARD enforcement on native close; repair repeated closes and orphaned drops whose saved flags are already absent.\n- Compare live container ruleset fingerprints instead of blindly caching or reinstalling every minute, preserving counters on unchanged policies and repairing drift. Inspect the actual FORWARD hook before showing broad container protection as active.\n- Preserve protected panel/reverse-proxy/SSH access through DNAT/FORWARD as well as INPUT; reject backup/runtime closes affecting these ports. Correct native backup enabled-state migration, validate nftables JSON envelopes and serialize traffic reads with mutations.\n- Base explicit-close diagnostics on verified kernel enforcement, including DNAT ports with broad container protection off; translate new diagnostic messages.\n- Require real-kernel isolated IPv4/IPv6 TCP/UDP INPUT and DNAT/FORWARD packet tests, advanced CIDR/interface/range/priority tests and expression syntax checks before building release binaries.\n- Fix native nftables port close/reopen and rollback failing with `existing nftables input hooks detected`: recognize the exact Firewall-UI-owned early INPUT hook in `firewall_ui_containers`, including recovery when the main table is missing. Continue rejecting foreign or changed input hooks.\n- Preserve the last working Firewall-UI policy if a real conflicting nftables hook appears; rejecting a change no longer deletes the installed protection.\n- Verify live closed-port enforcement for native nftables/iptables through the same actual INPUT and DNAT/FORWARD DROP checks used for system backends.\n\n…",
+          "assets": [
+            {
+              "name": "firewall-ui-docker-linux-amd64.tar.gz",
+              "url": "https://github.com/SawaMEN/Firewall-UI/releases/download/v1.4.1/firewall-ui-docker-linux-amd64.tar.gz",
+              "bytes": 23579183
+            },
+            {
+              "name": "firewall-ui-docker-linux-arm64.tar.gz",
+              "url": "https://github.com/SawaMEN/Firewall-UI/releases/download/v1.4.1/firewall-ui-docker-linux-arm64.tar.gz",
+              "bytes": 22820209
+            },
+            {
+              "name": "firewall-ui-linux-amd64",
+              "url": "https://github.com/SawaMEN/Firewall-UI/releases/download/v1.4.1/firewall-ui-linux-amd64",
+              "bytes": 9273528
+            },
+            {
+              "name": "firewall-ui-linux-arm64",
+              "url": "https://github.com/SawaMEN/Firewall-UI/releases/download/v1.4.1/firewall-ui-linux-arm64",
+              "bytes": 8716472
+            },
+            {
+              "name": "update.json",
+              "url": "https://github.com/SawaMEN/Firewall-UI/releases/download/v1.4.1/update.json",
+              "bytes": 1039
+            }
+          ]
+        },
+        {
+          "tag": "v1.4.0",
+          "title": "Firewall-UI 1.4.0",
+          "date": "2026-10-22T22:35:21Z",
+          "url": "https://github.com/SawaMEN/Firewall-UI/releases/tag/v1.4.0",
+          "preview": false,
+          "notes": "A single consolidated release after **1.3.7**. All intervening implementation,\nreview, documentation and version-bump commits are combined into one commit.\n\n- Verify TCP/UDP closures against live nftables INPUT and DNAT/FORWARD hooks and leading UFW DENY rules; never infer successful closure from saved settings alone. Repair drift and prevent managed ALLOW rules from reopening explicitly closed ports.\n- Protect published Docker/Podman ports in a dedicated nftables table, preserve administrator-owned policies, support firewalld zones and provide local access diagnostics, conflict analysis and traffic counters.\n- Make the main switch reflect and control the real UFW/firewalld service. Preserve existing system rules when disabling it.\n- Show saved closures and live external ALLOW rules in the firewall overview. Combine unknown rules into the same table with exact-rule deletion where safe, protecting SSH and panel access.\n- Add a configurable 30/60/120/300/600-second reconciliation interval (60 seconds by default), remove manual synchronization and batch status verification to reduce host subprocesses.\n- Complete Russian labels for port access, socket states, rules, diagnostics, settings and network errors. Preserve navigation and theme on refresh; keep manual and advanced rule editing separate.\n- Roll back unsuccessful manual-rule and auto-sync changes. Export actual system firewall state and restore the host-wide enabled/disabled state consistently.\n- Include the synchronization interval in backups while preserving compatibility with older backups. Reject zone restoration while firewalld is live, even if the saved preference is stale.\n- Refuse ambiguous source-port/forward-port rich-rule deletion; do not confuse source ports with destination ports or outgoing UFW rules with inbound permissions.\n- Remove redundant UFW reconciliation branches and share verification snapshots across closed ports; refresh snapshots after mutations.\n- Build Linux amd64/arm64 native binaries and Docker archives from the same verified commit. Retire intermediate 1.3.8–1.3.18 release tags only after the verified 1.4.0 stable release is published.",
+          "assets": [
+            {
+              "name": "firewall-ui-docker-linux-amd64.tar.gz",
+              "url": "https://github.com/SawaMEN/Firewall-UI/releases/download/v1.4.0/firewall-ui-docker-linux-amd64.tar.gz",
+              "bytes": 23551683
+            },
+            {
+              "name": "firewall-ui-docker-linux-arm64.tar.gz",
+              "url": "https://github.com/SawaMEN/Firewall-UI/releases/download/v1.4.0/firewall-ui-docker-linux-arm64.tar.gz",
+              "bytes": 22808498
+            },
+            {
+              "name": "firewall-ui-linux-amd64",
+              "url": "https://github.com/SawaMEN/Firewall-UI/releases/download/v1.4.0/firewall-ui-linux-amd64",
+              "bytes": 9228472
+            },
+            {
+              "name": "firewall-ui-linux-arm64",
+              "url": "https://github.com/SawaMEN/Firewall-UI/releases/download/v1.4.0/firewall-ui-linux-arm64",
+              "bytes": 8650936
+            },
+            {
+              "name": "update.json",
+              "url": "https://github.com/SawaMEN/Firewall-UI/releases/download/v1.4.0/update.json",
+              "bytes": 1039
+            }
+          ]
+        },
+        {
+          "tag": "v1.3.7",
+          "title": "Firewall-UI 1.3.7",
+          "date": "2026-10-11T11:03:06Z",
+          "url": "https://github.com/SawaMEN/Firewall-UI/releases/tag/v1.3.7",
+          "preview": false,
+          "notes": "## What's Changed\n* Finish installer, settings and panel navigation by @SawaMEN in https://github.com/SawaMEN/Firewall-UI/pull/1\n* Automate v1.0 stable and rolling dev updates by @SawaMEN in https://github.com/SawaMEN/Firewall-UI/pull/3\n* Firewall-UI v2 hardening and operations by @SawaMEN in https://github.com/SawaMEN/Firewall-UI/pull/4\n* Fix Docker password generation and channel-specific automatic updates by @SawaMEN in https://github.com/SawaMEN/Firewall-UI/pull/5\n\n## New Contributors\n* @SawaMEN made their first contribution in https://github.com/SawaMEN/Firewall-UI/pull/1\n\n**Full Changelog**: https://github.com/SawaMEN/Firewall-UI/commits/v1.3.7",
+          "assets": [
+            {
+              "name": "firewall-ui-docker-linux-amd64.tar.gz",
+              "url": "https://github.com/SawaMEN/Firewall-UI/releases/download/v1.3.7/firewall-ui-docker-linux-amd64.tar.gz",
+              "bytes": 23450263
+            },
+            {
+              "name": "firewall-ui-docker-linux-arm64.tar.gz",
+              "url": "https://github.com/SawaMEN/Firewall-UI/releases/download/v1.3.7/firewall-ui-docker-linux-arm64.tar.gz",
+              "bytes": 22710486
+            },
+            {
+              "name": "firewall-ui-linux-amd64",
+              "url": "https://github.com/SawaMEN/Firewall-UI/releases/download/v1.3.7/firewall-ui-linux-amd64",
+              "bytes": 8978616
+            },
+            {
+              "name": "firewall-ui-linux-arm64",
+              "url": "https://github.com/SawaMEN/Firewall-UI/releases/download/v1.3.7/firewall-ui-linux-arm64",
+              "bytes": 8454328
+            },
+            {
+              "name": "update.json",
+              "url": "https://github.com/SawaMEN/Firewall-UI/releases/download/v1.3.7/update.json",
+              "bytes": 1039
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "hiddify-app",
+      "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
+      "url": "https://github.com/SawaMEN/hiddify-app",
+      "branch": "main",
+      "language": "Kotlin",
+      "pushed": "2026-12-02T06:18:36Z",
+      "fork": true,
+      "archived": false,
+      "hasIssues": false,
+      "changelog": null,
+      "releases": [
+        {
+          "tag": "v1.1.1",
+          "title": "VetrOFF Client 1.1.1",
+          "date": "2026-10-15T17:19:53Z",
+          "url": "https://github.com/SawaMEN/hiddify-app/releases/tag/v1.1.1",
+          "preview": false,
+          "notes": "# VetrOFF Client v1.1.1\n\nVPN-клиент на Kotlin и Jetpack Compose для Android 10+ и ARM64-v8a.\n\n- Профили и подписки, маршрутизация приложений и доменов, диагностика и журнал.\n- Стабильный и Dev-каналы обновлений, фоновая загрузка и пропуск сборки.\n- Автопроверка обновлений при открытии клиента, компактный индикатор версии и пропуск сборки.\n- Сообщения об обновлении подписок, отсутствии изменений и ошибках.\n- Исправления маршрутизации, определения сети и расширенная диагностика завершений процесса.\n- VPN-ядро из стабильного релиза [SawaMEN/hiddify-core](https://github.com/SawaMEN/hiddify-core/releases/latest).\n\n[Скачать APK из этого релиза](https://github.com/SawaMEN/hiddify-app/releases/tag/v1.1.1)\n\nКанал обновлений и прогресс загрузки доступны в «О приложении». Установка обновления требует подтверждения Android.",
+          "assets": [
+            {
+              "name": "vetroff-Android-arm64-v8a.apk",
+              "url": "https://github.com/SawaMEN/hiddify-app/releases/download/v1.1.1/vetroff-Android-arm64-v8a.apk",
+              "bytes": 69232839
+            }
+          ]
+        },
+        {
+          "tag": "dev-latest",
+          "title": "VetrOFF Client Dev 1.1.3",
+          "date": "2026-10-12T21:51:12Z",
+          "url": "https://github.com/SawaMEN/hiddify-app/releases/tag/dev-latest",
+          "preview": true,
+          "notes": "# VetrOFF Client dev-latest\n\nVPN-клиент на Kotlin и Jetpack Compose для Android 10+ и ARM64-v8a.\n\n- Профили и подписки, маршрутизация приложений и доменов, диагностика и журнал.\n- Стабильный и Dev-каналы обновлений, фоновая загрузка и пропуск сборки.\n- Автопроверка обновлений при открытии клиента, компактный индикатор версии и пропуск сборки.\n- Сообщения об обновлении подписок, отсутствии изменений и ошибках.\n- Исправления маршрутизации, определения сети и расширенная диагностика завершений процесса.\n- VPN-ядро из стабильного релиза [SawaMEN/hiddify-core](https://github.com/SawaMEN/hiddify-core/releases/latest).\n\n[Скачать APK из этого релиза](https://github.com/SawaMEN/hiddify-app/releases/tag/dev-latest)\n\nКанал обновлений и прогресс загрузки доступны в «О приложении». Установка обновления требует подтверждения Android.\n\n## macOS 14+ / Apple Silicon\n\nВложения релиза: один Android APK и один `VetrOFF-macOS-arm64.dmg`.\nОткройте DMG и перенесите VetrOFF.app в «Программы».\n\nmacOS пока является технической сборкой интерфейса: VPN-подключение отключено.\nСборка имеет локальную ad-hoc подпись, но не подписана Apple Developer ID и\nне нотариализована. macOS может потребовать подтверждение через\n«Системные настройки → Конфиденциальность и безопасность → Всё равно открыть».\nДля работающего Network Extension нужны подпись Apple и проверка на Mac.",
+          "assets": [
+            {
+              "name": "vetroff-Android-arm64-v8a-dev.apk",
+              "url": "https://github.com/SawaMEN/hiddify-app/releases/download/dev-latest/vetroff-Android-arm64-v8a-dev.apk",
+              "bytes": 94509920
+            },
+            {
+              "name": "VetrOFF-macOS-arm64.dmg",
+              "url": "https://github.com/SawaMEN/hiddify-app/releases/download/dev-latest/VetrOFF-macOS-arm64.dmg",
+              "bytes": 47715962
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "hysteria2",
+      "description": "Hysteria2 installer for Ubuntu 22.04 / 24.04",
+      "url": "https://github.com/SawaMEN/hysteria2",
+      "branch": "main",
+      "language": "",
+      "pushed": "2026-02-18T08:03:02Z",
+      "fork": true,
+      "archived": false,
+      "hasIssues": false,
+      "changelog": null,
+      "releases": []
+    },
+    {
+      "name": "KitsuneMagisk",
+      "description": "A fork of KitsuneMagisk. Thanks to the original author @HuskyDG.",
+      "url": "https://github.com/SawaMEN/KitsuneMagisk",
+      "branch": "kitsune",
+      "language": "C++",
+      "pushed": "2026-11-29T22:17:26Z",
+      "fork": true,
+      "archived": false,
+      "hasIssues": false,
+      "changelog": null,
+      "releases": []
+    },
+    {
+      "name": "MBpostel",
+      "description": "Programms for analitic Postel Hostel",
+      "url": "https://github.com/SawaMEN/MBpostel",
+      "branch": "master",
+      "language": "C#",
+      "pushed": "2023-12-17T17:22:42Z",
+      "fork": false,
+      "archived": false,
+      "hasIssues": true,
+      "changelog": null,
+      "releases": [
+        {
+          "tag": "1.6",
+          "title": "1.6",
+          "date": "2023-12-17T16:38:40Z",
+          "url": "https://github.com/SawaMEN/MBpostel/releases/tag/1.6",
+          "preview": false,
+          "notes": "Inital Release",
+          "assets": [
+            {
+              "name": "Release.zip",
+              "url": "https://github.com/SawaMEN/MBpostel/releases/download/1.6/Release.zip",
+              "bytes": 617563
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MBpostel_updater",
+      "description": "MayBe Postel Update",
+      "url": "https://github.com/SawaMEN/MBpostel_updater",
+      "branch": "main",
+      "language": "",
+      "pushed": "2023-12-17T16:58:35Z",
+      "fork": false,
+      "archived": false,
+      "hasIssues": true,
+      "changelog": "https://github.com/SawaMEN/MBpostel_updater/blob/main/changelog.txt",
+      "releases": [
+        {
+          "tag": "1.6",
+          "title": "1.6",
+          "date": "2023-12-17T13:32:43Z",
+          "url": "https://github.com/SawaMEN/MBpostel_updater/releases/tag/1.6",
+          "preview": false,
+          "notes": "minnor fix",
+          "assets": [
+            {
+              "name": "update.zip",
+              "url": "https://github.com/SawaMEN/MBpostel_updater/releases/download/1.6/update.zip",
+              "bytes": 318380
+            }
+          ]
+        },
+        {
+          "tag": "1.5",
+          "title": "1.5",
+          "date": "2023-12-17T10:14:31Z",
+          "url": "https://github.com/SawaMEN/MBpostel_updater/releases/tag/1.5",
+          "preview": false,
+          "notes": "Максимум увеличен до 1000",
+          "assets": [
+            {
+              "name": "update.zip",
+              "url": "https://github.com/SawaMEN/MBpostel_updater/releases/download/1.5/update.zip",
+              "bytes": 19761
+            }
+          ]
+        },
+        {
+          "tag": "1.4",
+          "title": "1.4",
+          "date": "2023-12-17T08:02:03Z",
+          "url": "https://github.com/SawaMEN/MBpostel_updater/releases/tag/1.4",
+          "preview": false,
+          "notes": "Добавлен брак",
+          "assets": [
+            {
+              "name": "update.zip",
+              "url": "https://github.com/SawaMEN/MBpostel_updater/releases/download/1.4/update.zip",
+              "bytes": 304931
+            }
+          ]
+        },
+        {
+          "tag": "1.3",
+          "title": "1.3",
+          "date": "2023-12-07T14:53:28Z",
+          "url": "https://github.com/SawaMEN/MBpostel_updater/releases/tag/1.3",
+          "preview": false,
+          "notes": "Новая версия!\n\nСписок изменений:\nПеренос функции \"всего\"\nМелкие изменения \"акта\"\nДобавлены \"быстрые действия\"\nУказана версия программы\nДобавлен \"Лог\"",
+          "assets": [
+            {
+              "name": "update.zip",
+              "url": "https://github.com/SawaMEN/MBpostel_updater/releases/download/1.3/update.zip",
+              "bytes": 575594
+            }
+          ]
+        },
+        {
+          "tag": "1.2",
+          "title": "1.2",
+          "date": "2023-11-06T09:49:42Z",
+          "url": "https://github.com/SawaMEN/MBpostel_updater/releases/tag/1.2",
+          "preview": false,
+          "notes": "Fix Update",
+          "assets": [
+            {
+              "name": "update.zip",
+              "url": "https://github.com/SawaMEN/MBpostel_updater/releases/download/1.2/update.zip",
+              "bytes": 870730
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "multiserversubgen",
+      "description": "Комплексная система управления несколькими серверами 3X-UI/Xray с современным React интерфейсом.",
+      "url": "https://github.com/SawaMEN/multiserversubgen",
+      "branch": "main",
+      "language": "",
+      "pushed": "2026-03-01T04:22:17Z",
+      "fork": true,
+      "archived": false,
+      "hasIssues": false,
+      "changelog": null,
+      "releases": []
+    },
+    {
+      "name": "NVIDIA-patcher",
+      "description": "Adds 3D acceleration support for P106-090 / P106-100 / P104-100 / P104-101 / P102-100 / CMP 30HX / CMP 40HX / CMP 50HX / CMP 70HX / CMP 90HX / CMP 170HX mining cards as well as RTX 3060 3840SP, RTX 3080 Ti 20 GB, RTX 4070 10 GB, and L40 ES.",
+      "url": "https://github.com/SawaMEN/NVIDIA-patcher",
+      "branch": "master",
+      "language": "",
+      "pushed": "2026-01-07T00:51:56Z",
+      "fork": true,
+      "archived": false,
+      "hasIssues": false,
+      "changelog": null,
+      "releases": []
+    },
+    {
+      "name": "openwrt-passwall2",
+      "description": "",
+      "url": "https://github.com/SawaMEN/openwrt-passwall2",
+      "branch": "main",
+      "language": "",
+      "pushed": "2026-01-29T18:46:16Z",
+      "fork": true,
+      "archived": false,
+      "hasIssues": false,
+      "changelog": null,
+      "releases": []
+    },
+    {
+      "name": "podkop",
+      "description": "Dev podkop",
+      "url": "https://github.com/SawaMEN/podkop",
+      "branch": "main",
+      "language": "",
+      "pushed": "2026-01-29T07:03:41Z",
+      "fork": true,
+      "archived": false,
+      "hasIssues": false,
+      "changelog": null,
+      "releases": []
+    },
+    {
+      "name": "Polaris-FlashTool",
+      "description": "",
+      "url": "https://github.com/SawaMEN/Polaris-FlashTool",
+      "branch": "main",
+      "language": "C#",
+      "pushed": "2026-12-10T16:59:02Z",
+      "fork": false,
+      "archived": false,
+      "hasIssues": true,
+      "changelog": null,
+      "releases": [
+        {
+          "tag": "v0.45.8",
+          "title": "Polaris Flash Tool v0.45.8 — первый релиз",
+          "date": "2026-12-08T17:40:04Z",
+          "url": "https://github.com/SawaMEN/Polaris-FlashTool/releases/tag/v0.45.8",
+          "preview": false,
+          "notes": "# Polaris Flash Tool v0.45.8 — первый контрольный релиз\n\nПервая зафиксированная версия проекта для Windows x64. Главный результат: **удалось восстановить запуск одного PVCR 5001, записав восемь разделов из донорского дампа PVCR 6001**. Владелец подтвердил запуск и базовую работу 7 декабря 2026 года. Это не заводская прошивка и не гарантия совместимости всех экземпляров.\n\n## Как повторить проверенный сценарий\n\n1. Скачайте два вложения: `PolarisFlashTool.exe` и `PVCR-6001-blocks.zip`. Положите ZIP рядом с EXE либо в папку `plugins` рядом с ним. Не распаковывайте ZIP.\n2. Запустите программу, выберите по шильдику **PVCR 5001**. Подключайте только один робот. При необходимости установите драйвер Rockusb 5.14 кнопкой «Установить драйвер».\n3. Введите именно исследуемую плату в MaskROM проверенным для неё способом. Не используйте непроверенные контакты или кнопку стирания памяти. Автовыбор должен использовать оригинальный временный Loader 2.11.143, встроенный в EXE. Проверьте подключение и профиль: RK3308B/PD31 v13, FlashID 98DC902676, 950272 сектора (464 МиБ). Совпадение этих данных само по себе не доказывает модель.\n4. Сохраните собственный дамп и диагностику до любых изменений. На испытанном устройстве исходный Loader читал только первые 32 МиБ; полный оригинальный дамп отсутствовал. При возможности получите проверенную полную копию. Сохраняйте персональные данные локально.\n5. Если робот действительно неисправен, соответствует исследованной конфигурации и вы принимаете риск необратимой потери данных, откройте «Прошивка» → «PVCR 6001 → PVCR 5001 (эксперимент)» → «Подготовить и прошить 6001 (8 разделов)». Используйте Rockusb, а не экспериментальную запись WinUSB. Мастер проверяет плагин, Loader, разметку и идентичность устройства, сохраняет исходный префикс NAND и запрашивает отдельное подтверждение принудительной записи. Не обходите проверки. Если выполнялся RAM-эксперимент, необходим холодный MaskROM и новый запуск приложения.\n6. Не отключайте питание или USB во время записи. Дождитесь окончания и сохраните `operation.txt`. При ошибке не повторяйте прошивку вслепую. После успешного окончания следуйте указаниям мастера, завершите сеанс и проверьте обычный запуск робота.\n\n## Реальный результат испытания\n\n- 8/8 разделов обработаны семью успешными WL-командами (misc и boot объединены для выравнивания).\n- Полное контрольное чтение: 4/8 разделов; rootfs проверен частично; recovery, userdata и home не подтверждены чтением.\n- Робот включился и работает по сообщению владельца. Точка доступа Wi-Fi пока называется PVCR-6001.\n- Полная проверка привязки в приложении, навигации, датчиков, подачи воды, мощности и зарядной станции не завершена.\n- Не применять к PVCR 5003, 5004 или G2. Не перепрошивать исправный робот ради проверки. Донорский ZIP не является универсальной заводской прошивкой.\n\n[Подробный аппаратный отчёт](https://github.com/SawaMEN/Polaris-FlashTool/blob/58a41f6edb057b08e17b3d5616db51042473f6f4/docs/pvcr5001-6001-hardware-result.md)\n\n## Файлы\n\n| Файл | SHA-256 |\n|---|---|\n| PolarisFlashTool.exe | `3552d629ca2cbf3922bf3f677e60333bc4cb1ddb3b6e2716115a12aa68b18442` |\n| PVCR-6001-blocks.zip | `27f458f7a7b768c1af9c6485d61563ea04bc64be776086d437d13194c20c6a96` |\n\nEXE взят без изменений из успешной сборки [48119785033](https://github.com/SawaMEN/Polaris-FlashTool/actions/runs/48119785033), исходный коммит `58a41f6edb057b08e17b3d5616db51042473f6f4`. Аппаратное испытание выполнено на предыдущей версии программы, а не повторено на 0.45.8.\n\nЭто фиксированный релиз. Дальнейшая разработка продолжается в main и обновляемом [Dev-релизе](https://github.com/SawaMEN/Polaris-FlashTool/releases/tag/windows-full-preview). Встроенная проверка обновлений этой версии обращается к Dev; установка требует согласия пользователя. SHA-256 обеспечивает проверку целостности, но не заменяет цифровую подпись.",
+          "assets": [
+            {
+              "name": "PolarisFlashTool.exe",
+              "url": "https://github.com/SawaMEN/Polaris-FlashTool/releases/download/v0.45.8/PolarisFlashTool.exe",
+              "bytes": 69835490
+            },
+            {
+              "name": "PVCR-6001-blocks.zip",
+              "url": "https://github.com/SawaMEN/Polaris-FlashTool/releases/download/v0.45.8/PVCR-6001-blocks.zip",
+              "bytes": 145897161
+            }
+          ]
+        },
+        {
+          "tag": "research-2026-12-08",
+          "title": "Polaris Flash Tool — Research Archive",
+          "date": "2026-12-08T17:30:41Z",
+          "url": "https://github.com/SawaMEN/Polaris-FlashTool/releases/tag/research-2026-12-08",
+          "preview": false,
+          "notes": "Архив исследований Polaris. Оригинальные сервисные прошивки, MPTool, документация, дампы NAND, диагностические журналы и компоненты восстановления.",
+          "assets": [
+            {
+              "name": "Polaris-Research.zip.001",
+              "url": "https://github.com/SawaMEN/Polaris-FlashTool/releases/download/research-2026-12-08/Polaris-Research.zip.001",
+              "bytes": 41943040
+            },
+            {
+              "name": "Polaris-Research.zip.002",
+              "url": "https://github.com/SawaMEN/Polaris-FlashTool/releases/download/research-2026-12-08/Polaris-Research.zip.002",
+              "bytes": 41943040
+            },
+            {
+              "name": "Polaris-Research.zip.003",
+              "url": "https://github.com/SawaMEN/Polaris-FlashTool/releases/download/research-2026-12-08/Polaris-Research.zip.003",
+              "bytes": 41943040
+            },
+            {
+              "name": "Polaris-Research.zip.004",
+              "url": "https://github.com/SawaMEN/Polaris-FlashTool/releases/download/research-2026-12-08/Polaris-Research.zip.004",
+              "bytes": 41943040
+            },
+            {
+              "name": "Polaris-Research.zip.005",
+              "url": "https://github.com/SawaMEN/Polaris-FlashTool/releases/download/research-2026-12-08/Polaris-Research.zip.005",
+              "bytes": 41943040
+            },
+            {
+              "name": "Polaris-Research.zip.006",
+              "url": "https://github.com/SawaMEN/Polaris-FlashTool/releases/download/research-2026-12-08/Polaris-Research.zip.006",
+              "bytes": 22997544
+            }
+          ]
+        },
+        {
+          "tag": "data-plugins",
+          "title": "Polaris Flash Tool — загружаемые данные",
+          "date": "2026-12-04T13:37:40Z",
+          "url": "https://github.com/SawaMEN/Polaris-FlashTool/releases/tag/data-plugins",
+          "preview": true,
+          "notes": "Донорские ZIP и сервисные IMG для Polaris Flash Tool. Программа скачивает нужный файл при первом обращении, проверяет размер и SHA-256 и сохраняет локальную копию. Сервисные IMG предназначены для совместимых моделей по каталогу.",
+          "assets": [
+            {
+              "name": "PD3E4E1-YXBOT-03.19.0020.0807.img",
+              "url": "https://github.com/SawaMEN/Polaris-FlashTool/releases/download/data-plugins/PD3E4E1-YXBOT-03.19.0020.0807.img",
+              "bytes": 22537115
+            },
+            {
+              "name": "PD4S-YXBOT-02.19.0008.0901.img",
+              "url": "https://github.com/SawaMEN/Polaris-FlashTool/releases/download/data-plugins/PD4S-YXBOT-02.19.0008.0901.img",
+              "bytes": 12224852
+            },
+            {
+              "name": "PD4S1_CB-YXBOT-03.19.0021.1025.img",
+              "url": "https://github.com/SawaMEN/Polaris-FlashTool/releases/download/data-plugins/PD4S1_CB-YXBOT-03.19.0021.1025.img",
+              "bytes": 22803181
+            },
+            {
+              "name": "PVCR-5004-blocks.zip",
+              "url": "https://github.com/SawaMEN/Polaris-FlashTool/releases/download/data-plugins/PVCR-5004-blocks.zip",
+              "bytes": 96882902
+            },
+            {
+              "name": "PVCR-6001-blocks.zip",
+              "url": "https://github.com/SawaMEN/Polaris-FlashTool/releases/download/data-plugins/PVCR-6001-blocks.zip",
+              "bytes": 145897161
+            }
+          ]
+        },
+        {
+          "tag": "windows-full-preview",
+          "title": "Polaris Flash Tool — Windows x64 (один EXE)",
+          "date": "2026-11-28T21:19:16Z",
+          "url": "https://github.com/SawaMEN/Polaris-FlashTool/releases/tag/windows-full-preview",
+          "preview": false,
+          "notes": "Версия: 0.50.0+c7aaf71625e22a4c958f502e4de0ba6c3f78dde5\n\nСкачайте и запустите PolarisFlashTool.exe на Windows 10/11 x64. Драйверы, временные загрузчики и среда .NET входят в комплект. Выберите модель и нажмите «Начать проверку».\n\nВ боковом меню доступны проверка, резервные копии, восстановление и справка. Простое восстановление PVCR 5001 и 5004 запускается с главной. Перед записью программа показывает план и результаты проверок.\n\nМастер скачивает нужный донорский ZIP или сервисный IMG и сверяет SHA-256. Для PVCR 5004 аварийный сценарий открывается через «Восстановление → Показать операции». Исходная копия этой платы выбирается локально. [Руководство](https://github.com/SawaMEN/Polaris-FlashTool/blob/c7aaf71625e22a4c958f502e4de0ba6c3f78dde5/docs/usage.md)\n\nSHA-256: be39d600d7a33eeb48a1c4b8c9e5aee6e54923ece4c99c21613336547d99e3c8\n\nКоммит: c7aaf71625e22a4c958f502e4de0ba6c3f78dde5",
+          "assets": [
+            {
+              "name": "PolarisFlashTool.exe",
+              "url": "https://github.com/SawaMEN/Polaris-FlashTool/releases/download/windows-full-preview/PolarisFlashTool.exe",
+              "bytes": 69963945
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SharX",
+      "description": "Open beta testing of 3x-ui v3.0.0b. New architecture, node mode support, Docker-based deployment, and ongoing improvements. Feedback and bug reports are welcome.",
+      "url": "https://github.com/SawaMEN/SharX",
+      "branch": "main",
+      "language": "",
+      "pushed": "2026-01-29T23:51:51Z",
+      "fork": true,
+      "archived": false,
+      "hasIssues": false,
+      "changelog": null,
+      "releases": []
+    },
+    {
+      "name": "test001",
+      "description": "Testing exerciseexercise",
+      "url": "https://github.com/SawaMEN/test001",
+      "branch": "master",
+      "language": "C#",
+      "pushed": "2022-05-29T04:25:58Z",
+      "fork": false,
+      "archived": false,
+      "hasIssues": true,
+      "changelog": null,
+      "releases": []
+    },
+    {
+      "name": "vacuumhub",
+      "description": "",
+      "url": "https://github.com/SawaMEN/vacuumhub",
+      "branch": "main",
+      "language": "Go",
+      "pushed": "2026-11-29T22:20:39Z",
+      "fork": false,
+      "archived": false,
+      "hasIssues": true,
+      "changelog": null,
+      "releases": [
+        {
+          "tag": "v0.7.153",
+          "title": "VacuumHub v0.7.153 — native systemd",
+          "date": "2026-11-29T22:20:39Z",
+          "url": "https://github.com/SawaMEN/vacuumhub/releases/tag/v0.7.153",
+          "preview": false,
+          "notes": "Native HTTPS-only IP/domain installation. No Docker on the VDS; amd64/arm64 binaries with embedded web UI and SQLite.",
+          "assets": [
+            {
+              "name": "SHA256SUMS",
+              "url": "https://github.com/SawaMEN/vacuumhub/releases/download/v0.7.153/SHA256SUMS",
+              "bytes": 190
+            },
+            {
+              "name": "vacuumhub-linux-amd64.tar.gz",
+              "url": "https://github.com/SawaMEN/vacuumhub/releases/download/v0.7.153/vacuumhub-linux-amd64.tar.gz",
+              "bytes": 3705686
+            },
+            {
+              "name": "vacuumhub-linux-arm64.tar.gz",
+              "url": "https://github.com/SawaMEN/vacuumhub/releases/download/v0.7.153/vacuumhub-linux-arm64.tar.gz",
+              "bytes": 3456612
+            }
+          ]
+        },
+        {
+          "tag": "v0.7.152",
+          "title": "VacuumHub v0.7.152 — native systemd",
+          "date": "2026-11-28T21:10:56Z",
+          "url": "https://github.com/SawaMEN/vacuumhub/releases/tag/v0.7.152",
+          "preview": false,
+          "notes": "Native HTTPS-only IP/domain installation. No Docker on the VDS; amd64/arm64 binaries with embedded web UI and SQLite.",
+          "assets": [
+            {
+              "name": "SHA256SUMS",
+              "url": "https://github.com/SawaMEN/vacuumhub/releases/download/v0.7.152/SHA256SUMS",
+              "bytes": 190
+            },
+            {
+              "name": "vacuumhub-linux-amd64.tar.gz",
+              "url": "https://github.com/SawaMEN/vacuumhub/releases/download/v0.7.152/vacuumhub-linux-amd64.tar.gz",
+              "bytes": 3705687
+            },
+            {
+              "name": "vacuumhub-linux-arm64.tar.gz",
+              "url": "https://github.com/SawaMEN/vacuumhub/releases/download/v0.7.152/vacuumhub-linux-arm64.tar.gz",
+              "bytes": 3456613
+            }
+          ]
+        },
+        {
+          "tag": "v0.7.150",
+          "title": "VacuumHub v0.7.150 — native systemd",
+          "date": "2026-11-18T20:23:35Z",
+          "url": "https://github.com/SawaMEN/vacuumhub/releases/tag/v0.7.150",
+          "preview": false,
+          "notes": "Native HTTPS-only IP/domain installation. No Docker on the VDS; amd64/arm64 binaries with embedded web UI and SQLite.",
+          "assets": [
+            {
+              "name": "SHA256SUMS",
+              "url": "https://github.com/SawaMEN/vacuumhub/releases/download/v0.7.150/SHA256SUMS",
+              "bytes": 190
+            },
+            {
+              "name": "vacuumhub-linux-amd64.tar.gz",
+              "url": "https://github.com/SawaMEN/vacuumhub/releases/download/v0.7.150/vacuumhub-linux-amd64.tar.gz",
+              "bytes": 3703833
+            },
+            {
+              "name": "vacuumhub-linux-arm64.tar.gz",
+              "url": "https://github.com/SawaMEN/vacuumhub/releases/download/v0.7.150/vacuumhub-linux-arm64.tar.gz",
+              "bytes": 3455204
+            }
+          ]
+        },
+        {
+          "tag": "v0.7.146",
+          "title": "VacuumHub v0.7.146 — native systemd",
+          "date": "2026-11-09T02:44:49Z",
+          "url": "https://github.com/SawaMEN/vacuumhub/releases/tag/v0.7.146",
+          "preview": false,
+          "notes": "Native HTTPS-only IP/domain installation. No Docker on the VDS; amd64/arm64 binaries with embedded web UI and SQLite.",
+          "assets": [
+            {
+              "name": "SHA256SUMS",
+              "url": "https://github.com/SawaMEN/vacuumhub/releases/download/v0.7.146/SHA256SUMS",
+              "bytes": 190
+            },
+            {
+              "name": "vacuumhub-linux-amd64.tar.gz",
+              "url": "https://github.com/SawaMEN/vacuumhub/releases/download/v0.7.146/vacuumhub-linux-amd64.tar.gz",
+              "bytes": 3704501
+            },
+            {
+              "name": "vacuumhub-linux-arm64.tar.gz",
+              "url": "https://github.com/SawaMEN/vacuumhub/releases/download/v0.7.146/vacuumhub-linux-arm64.tar.gz",
+              "bytes": 3454748
+            }
+          ]
+        },
+        {
+          "tag": "v0.7.144",
+          "title": "VacuumHub v0.7.144 — native systemd",
+          "date": "2026-11-08T23:22:02Z",
+          "url": "https://github.com/SawaMEN/vacuumhub/releases/tag/v0.7.144",
+          "preview": false,
+          "notes": "Native HTTPS-only IP/domain installation. No Docker on the VDS; amd64/arm64 binaries with embedded web UI and SQLite.",
+          "assets": [
+            {
+              "name": "SHA256SUMS",
+              "url": "https://github.com/SawaMEN/vacuumhub/releases/download/v0.7.144/SHA256SUMS",
+              "bytes": 190
+            },
+            {
+              "name": "vacuumhub-linux-amd64.tar.gz",
+              "url": "https://github.com/SawaMEN/vacuumhub/releases/download/v0.7.144/vacuumhub-linux-amd64.tar.gz",
+              "bytes": 3704499
+            },
+            {
+              "name": "vacuumhub-linux-arm64.tar.gz",
+              "url": "https://github.com/SawaMEN/vacuumhub/releases/download/v0.7.144/vacuumhub-linux-arm64.tar.gz",
+              "bytes": 3454749
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VetrOFF-Client",
+      "description": "Клиент для работы с VetrOFF Proxy",
+      "url": "https://github.com/SawaMEN/VetrOFF-Client",
+      "branch": "main",
+      "language": "Kotlin",
+      "pushed": "2026-12-05T21:39:14Z",
+      "fork": false,
+      "archived": false,
+      "hasIssues": true,
+      "changelog": null,
+      "releases": []
+    },
+    {
+      "name": "VetrOFF-Core",
+      "description": "",
+      "url": "https://github.com/SawaMEN/VetrOFF-Core",
+      "branch": "main",
+      "language": "Go",
+      "pushed": "2026-12-03T05:08:35Z",
+      "fork": false,
+      "archived": false,
+      "hasIssues": true,
+      "changelog": null,
+      "releases": [
+        {
+          "tag": "v0.1.2",
+          "title": "VetrOFF-Core 0.1.2",
+          "date": "2026-12-02T22:29:42Z",
+          "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/tag/v0.1.2",
+          "preview": false,
+          "notes": "## What's Changed\n* VetrOFF-Core 0.1.2-rc1: 3x-ui compatibility gates by @SawaMEN in https://github.com/SawaMEN/VetrOFF-Core/pull/14\n\n\n**Full Changelog**: https://github.com/SawaMEN/VetrOFF-Core/compare/v0.1.1...v0.1.2",
+          "assets": [
+            {
+              "name": "native-android-arm64.tar.gz",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.2/native-android-arm64.tar.gz",
+              "bytes": 92083293
+            },
+            {
+              "name": "native-ios.tar.gz",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.2/native-ios.tar.gz",
+              "bytes": 176128688
+            },
+            {
+              "name": "native-linux-amd64.tar.gz",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.2/native-linux-amd64.tar.gz",
+              "bytes": 50865734
+            },
+            {
+              "name": "native-linux-arm64.tar.gz",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.2/native-linux-arm64.tar.gz",
+              "bytes": 47174037
+            },
+            {
+              "name": "native-macos.tar.gz",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.2/native-macos.tar.gz",
+              "bytes": 311644824
+            },
+            {
+              "name": "native-openwrt.tar.gz",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.2/native-openwrt.tar.gz",
+              "bytes": 245826333
+            },
+            {
+              "name": "native-windows-amd64.tar.gz",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.2/native-windows-amd64.tar.gz",
+              "bytes": 49982310
+            },
+            {
+              "name": "SHA256SUMS",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.2/SHA256SUMS",
+              "bytes": 1637
+            },
+            {
+              "name": "vetroff-core-darwin-amd64",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.2/vetroff-core-darwin-amd64",
+              "bytes": 128003264
+            },
+            {
+              "name": "vetroff-core-darwin-amd64.sources.txt",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.2/vetroff-core-darwin-amd64.sources.txt",
+              "bytes": 2229
+            },
+            {
+              "name": "vetroff-core-darwin-arm64",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.2/vetroff-core-darwin-arm64",
+              "bytes": 119310114
+            },
+            {
+              "name": "vetroff-core-darwin-arm64.sources.txt",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.2/vetroff-core-darwin-arm64.sources.txt",
+              "bytes": 2229
+            },
+            {
+              "name": "vetroff-core-linux-amd64.sources.txt",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.2/vetroff-core-linux-amd64.sources.txt",
+              "bytes": 2267
+            },
+            {
+              "name": "vetroff-core-linux-amd64.tar.gz",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.2/vetroff-core-linux-amd64.tar.gz",
+              "bytes": 48090483
+            },
+            {
+              "name": "vetroff-core-linux-arm64.sources.txt",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.2/vetroff-core-linux-arm64.sources.txt",
+              "bytes": 2267
+            },
+            {
+              "name": "vetroff-core-linux-arm64.tar.gz",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.2/vetroff-core-linux-arm64.tar.gz",
+              "bytes": 43725493
+            },
+            {
+              "name": "vetroff-core-windows-amd64.exe.sources.txt",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.2/vetroff-core-windows-amd64.exe.sources.txt",
+              "bytes": 2221
+            },
+            {
+              "name": "vetroff-core-windows-amd64.exe.tar.gz",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.2/vetroff-core-windows-amd64.exe.tar.gz",
+              "bytes": 49530887
+            }
+          ]
+        },
+        {
+          "tag": "v0.1.1",
+          "title": "VetrOFF-Core 0.1.1",
+          "date": "2026-12-02T20:21:57Z",
+          "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/tag/v0.1.1",
+          "preview": false,
+          "notes": "## What's Changed\n* VetrOFF-Core 0.1.1: sing-box v5, NaiveProxy and native packages by @SawaMEN in https://github.com/SawaMEN/VetrOFF-Core/pull/12\n\n\n**Full Changelog**: https://github.com/SawaMEN/VetrOFF-Core/compare/v0.1.0...v0.1.1",
+          "assets": [
+            {
+              "name": "native-android-arm64.tar.gz",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.1/native-android-arm64.tar.gz",
+              "bytes": 92158730
+            },
+            {
+              "name": "native-ios.tar.gz",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.1/native-ios.tar.gz",
+              "bytes": 176127844
+            },
+            {
+              "name": "native-linux-amd64.tar.gz",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.1/native-linux-amd64.tar.gz",
+              "bytes": 50861421
+            },
+            {
+              "name": "native-linux-arm64.tar.gz",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.1/native-linux-arm64.tar.gz",
+              "bytes": 47174074
+            },
+            {
+              "name": "native-macos.tar.gz",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.1/native-macos.tar.gz",
+              "bytes": 311638498
+            },
+            {
+              "name": "native-openwrt.tar.gz",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.1/native-openwrt.tar.gz",
+              "bytes": 245807222
+            },
+            {
+              "name": "native-windows-amd64.tar.gz",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.1/native-windows-amd64.tar.gz",
+              "bytes": 49983456
+            },
+            {
+              "name": "SHA256SUMS",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.1/SHA256SUMS",
+              "bytes": 1637
+            },
+            {
+              "name": "vetroff-core-darwin-amd64",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.1/vetroff-core-darwin-amd64",
+              "bytes": 127999168
+            },
+            {
+              "name": "vetroff-core-darwin-amd64.sources.txt",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.1/vetroff-core-darwin-amd64.sources.txt",
+              "bytes": 2229
+            },
+            {
+              "name": "vetroff-core-darwin-arm64",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.1/vetroff-core-darwin-arm64",
+              "bytes": 119310114
+            },
+            {
+              "name": "vetroff-core-darwin-arm64.sources.txt",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.1/vetroff-core-darwin-arm64.sources.txt",
+              "bytes": 2229
+            },
+            {
+              "name": "vetroff-core-linux-amd64.sources.txt",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.1/vetroff-core-linux-amd64.sources.txt",
+              "bytes": 2240
+            },
+            {
+              "name": "vetroff-core-linux-amd64.tar.gz",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.1/vetroff-core-linux-amd64.tar.gz",
+              "bytes": 47859709
+            },
+            {
+              "name": "vetroff-core-linux-arm64.sources.txt",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.1/vetroff-core-linux-arm64.sources.txt",
+              "bytes": 2240
+            },
+            {
+              "name": "vetroff-core-linux-arm64.tar.gz",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.1/vetroff-core-linux-arm64.tar.gz",
+              "bytes": 43506455
+            },
+            {
+              "name": "vetroff-core-windows-amd64.exe.sources.txt",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.1/vetroff-core-windows-amd64.exe.sources.txt",
+              "bytes": 2221
+            },
+            {
+              "name": "vetroff-core-windows-amd64.exe.tar.gz",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.1/vetroff-core-windows-amd64.exe.tar.gz",
+              "bytes": 49531530
+            }
+          ]
+        },
+        {
+          "tag": "v0.1.0",
+          "title": "VetrOFF-Core 0.1.0",
+          "date": "2026-12-02T16:48:28Z",
+          "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/tag/v0.1.0",
+          "preview": false,
+          "notes": "**Full Changelog**: https://github.com/SawaMEN/VetrOFF-Core/compare/v0.0.4...v0.1.0",
+          "assets": [
+            {
+              "name": "SHA256SUMS",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.0/SHA256SUMS",
+              "bytes": 463
+            },
+            {
+              "name": "vetroff-core-darwin-amd64",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.0/vetroff-core-darwin-amd64",
+              "bytes": 119257856
+            },
+            {
+              "name": "vetroff-core-darwin-arm64",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.0/vetroff-core-darwin-arm64",
+              "bytes": 111409970
+            },
+            {
+              "name": "vetroff-core-linux-amd64",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.0/vetroff-core-linux-amd64",
+              "bytes": 120041632
+            },
+            {
+              "name": "vetroff-core-linux-arm64",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.0/vetroff-core-linux-arm64",
+              "bytes": 111083680
+            },
+            {
+              "name": "vetroff-core-windows-amd64.exe",
+              "url": "https://github.com/SawaMEN/VetrOFF-Core/releases/download/v0.1.0/vetroff-core-windows-amd64.exe",
+              "bytes": 133168640
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VetroffProxy",
+      "description": "FoxTunnel",
+      "url": "https://github.com/SawaMEN/VetroffProxy",
+      "branch": "main",
+      "language": "Go",
+      "pushed": "2026-12-10T16:44:20Z",
+      "fork": false,
+      "archived": false,
+      "hasIssues": true,
+      "changelog": null,
+      "releases": [
+        {
+          "tag": "v0.1.3",
+          "title": "VetroffProxy v0.1.3",
+          "date": "2026-12-03T10:05:13Z",
+          "url": "https://github.com/SawaMEN/VetroffProxy/releases/tag/v0.1.3",
+          "preview": false,
+          "notes": "# VetroffProxy v0.1.3\n\nUnified Linux distribution: NSS, Necko and native vetroff-tun in each archive.\nWindows, macOS and Android TUN packages are separate assets in this same release.\nWindows requires the official Wintun DLL; platform integrations remain experimental.\n\nSource commit: c464a414648d1068395c87ccca5b5c786986191c\n\n| Archive | SHA-256 | Bytes |\n|---|---|---:|\n| vetroff_0.1.3_linux_amd64.tar.gz | ec2e456597859fd1cf0d64742c51363397e34add5f834fd149c2e7f5cb0417b2 | 196588758 |\n| vetroff_0.1.3_linux_arm64.tar.gz | f7c561b439454ca1019eafc97b1beecd09e2cdbf9a81bdc05dcddf30dfc3cbe3 | 190273358 |\n| vetroff_0.1.3_tun_android_arm64.zip | bede0d74688a63e93c13bc4a1119b3667e8ef3a35e6ff1fa404b439fedcb4403 | 8769521 |\n| vetroff_0.1.3_tun_macos_amd64.zip | f45ea16f84ba5ee62b8163a1670b3c0d03bf5b2eb86223e20ea5587c0d6f6010 | 9188141 |\n| vetroff_0.1.3_tun_macos_arm64.zip | f0747863d7e29e4e9d84d20854a8e49faf188280f62c0c1650783c1128460bf7 | 8676239 |\n| vetroff_0.1.3_tun_windows_amd64.zip | 64825077be17dd2fca081fd2f5e4423d85d6668e3c723b7f5b96cb807c587edf | 9021534 |\n| vetroff_0.1.3_tun_windows_arm64.zip | 56b29710de298b0a7eda01456c877e0738fb6ad839268a34065915f2ab54d9ac | 8285975 |\n\nVerify GitHub artifact attestations for this repository, source commit and release workflow.\nKeep the full extracted bundle, including runtime/ and lib/.\nThe protocol/runtime remain experimental; the version number does not establish DPI indistinguishability.\n\n## Experimental native TUN support (v0.1.3)\n\n- Optional host module with a shared gVisor IPv4/IPv6 TCP/UDP stack using the VetroffProxy SDK directly.\n- Linux TUN with UID-scoped policy routing, optional nftables kill switch and captured DNS remapping. The original CLI also supports an optional external tun2socks bridge.\n- Android ARM64 VpnService integration library, Windows Wintun host, and macOS utun host.\n- CI builds Linux, Windows and macOS AMD64/ARM64 and Android ARM64. The Linux namespace integration test verifies TCP/UDP echo, empty UDP datagrams, direct-path blocking and orderly route rollback. macOS utun open/close is tested.\n\nUpdated release packaging places vetroff-tun inside each unified Linux NSS/Necko archive, with separate Windows, macOS and Android TUN ZIP assets in the same release. The Windows driver DLL is not bundled. See [TUN documentation](../../host/tun/README.md) in the source tree. Windows/macOS routing and kill switch are not managed; Android needs a host VpnService and host-app exclusion. Linux UID filtering is not a device-wide DNS leak guarantee; reverse-path filtering may require appropriate configuration. Windows and Android real-device forwarding remains unverified. These integrations are experimental and opt-in.\n## VetroffProxy: Linux installation\n\nLinux amd64: download a single `vetroff_VERSION_linux_amd64.tar.gz` archive.\nIt contains one NSS-enabled VetroffProxy CLI, the full verified Necko runtime,\na private managed helper, NSS libraries, source patches and licenses.\nExtract the whole directory; do not move the executable without `lib/` and `runtime/`.\n\n```sh\ntar -xzf vetroff_VERSION_linux_amd64.tar.gz\nexport VETROFF_USER='your-user'\nexport VETROFF_PASSWORD='your-password'\n./vetroff-necko/vetroff client --engine auto --transport h3-connect \\\n  --server https://proxy.example.com --listen 127.0.0.1:1080\n```\n\nThe combined bundle selects full Necko for compatible H2/H3 CONNECT, and uses\nNSS/Go for modes Necko cannot implement. Force `--engine necko` to reject\nunsupported features instead of automatically selecting another engine.\nRun `./vetroff-necko/vetroff version --json` to inspect compiled backends.\nGo SDK consumers can use `Engine: \"auto\"` and `NeckoBundle` pointing to the\nextracted directory. Empty Engine in the SDK preserves builtin behavior.\n\nLinux arm64: one `vetroff_VERSION_linux_arm64.tar.gz` archive with NSS and the\ncomplete Necko runtime, matching the AMD64 distribution. Both archives require signature/provenance verification\n\n…",
+          "assets": [
+            {
+              "name": "vetroff_0.1.3_linux_amd64.tar.gz",
+              "url": "https://github.com/SawaMEN/VetroffProxy/releases/download/v0.1.3/vetroff_0.1.3_linux_amd64.tar.gz",
+              "bytes": 196588758
+            },
+            {
+              "name": "vetroff_0.1.3_linux_arm64.tar.gz",
+              "url": "https://github.com/SawaMEN/VetroffProxy/releases/download/v0.1.3/vetroff_0.1.3_linux_arm64.tar.gz",
+              "bytes": 190273358
+            },
+            {
+              "name": "vetroff_0.1.3_tun_android_arm64.zip",
+              "url": "https://github.com/SawaMEN/VetroffProxy/releases/download/v0.1.3/vetroff_0.1.3_tun_android_arm64.zip",
+              "bytes": 8769521
+            },
+            {
+              "name": "vetroff_0.1.3_tun_macos_amd64.zip",
+              "url": "https://github.com/SawaMEN/VetroffProxy/releases/download/v0.1.3/vetroff_0.1.3_tun_macos_amd64.zip",
+              "bytes": 9188141
+            },
+            {
+              "name": "vetroff_0.1.3_tun_macos_arm64.zip",
+              "url": "https://github.com/SawaMEN/VetroffProxy/releases/download/v0.1.3/vetroff_0.1.3_tun_macos_arm64.zip",
+              "bytes": 8676239
+            },
+            {
+              "name": "vetroff_0.1.3_tun_windows_amd64.zip",
+              "url": "https://github.com/SawaMEN/VetroffProxy/releases/download/v0.1.3/vetroff_0.1.3_tun_windows_amd64.zip",
+              "bytes": 9021534
+            },
+            {
+              "name": "vetroff_0.1.3_tun_windows_arm64.zip",
+              "url": "https://github.com/SawaMEN/VetroffProxy/releases/download/v0.1.3/vetroff_0.1.3_tun_windows_arm64.zip",
+              "bytes": 8285975
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "VPN_bot_for_3X-UI",
+      "description": "",
+      "url": "https://github.com/SawaMEN/VPN_bot_for_3X-UI",
+      "branch": "main",
+      "language": "",
+      "pushed": "2026-01-28T13:33:44Z",
+      "fork": true,
+      "archived": false,
+      "hasIssues": false,
+      "changelog": null,
+      "releases": []
+    },
+    {
+      "name": "xray-with-selfsni",
+      "description": "Инструкции по созданию по созданию своего VPN - proxy сервера на протоколе vless с собственным сайтом на сервере.",
+      "url": "https://github.com/SawaMEN/xray-with-selfsni",
+      "branch": "main",
+      "language": "",
+      "pushed": "2026-02-01T08:30:09Z",
+      "fork": true,
+      "archived": false,
+      "hasIssues": false,
+      "changelog": null,
+      "releases": []
+    },
+    {
+      "name": "zapret",
+      "description": "DPI bypass multi platform",
+      "url": "https://github.com/SawaMEN/zapret",
+      "branch": "master",
+      "language": "C",
+      "pushed": "2026-11-29T22:16:42Z",
+      "fork": true,
+      "archived": false,
+      "hasIssues": false,
+      "changelog": null,
+      "releases": []
+    },
+    {
+      "name": "zapret-win-bundle",
+      "description": "zapret and blockcheck binary bundle for windows",
+      "url": "https://github.com/SawaMEN/zapret-win-bundle",
+      "branch": "master",
+      "language": "",
+      "pushed": "2026-01-22T11:58:46Z",
+      "fork": true,
+      "archived": false,
+      "hasIssues": false,
+      "changelog": null,
+      "releases": []
+    },
+    {
+      "name": "zapret2",
+      "description": "anti-dpi software",
+      "url": "https://github.com/SawaMEN/zapret2",
+      "branch": "master",
+      "language": "C",
+      "pushed": "2026-11-29T22:16:40Z",
+      "fork": true,
+      "archived": false,
+      "hasIssues": false,
+      "changelog": null,
+      "releases": []
+    }
+  ]
+}

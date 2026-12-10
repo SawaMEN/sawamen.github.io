@@ -1,0 +1,116 @@
+{
+  "Polaris-FlashTool": {
+    "title": "Polaris Flash Tool",
+    "category": "Устройства",
+    "summary": "Диагностика, резервное копирование и восстановление роботов-пылесосов Polaris на Rockchip RK3308.",
+    "priority": 1
+  },
+  "VetrOFF-Client": {
+    "title": "VetrOFF Client",
+    "category": "Android",
+    "summary": "VPN-клиент для Android 10 и новее. Профили, подписки и маршрутизация приложений.",
+    "priority": 2
+  },
+  "VetroffProxy": {
+    "category": "Сеть",
+    "summary": "Встраиваемый модуль для передачи TCP и UDP через HTTPS, с Go SDK и клиентским интерфейсом SOCKS5.",
+    "priority": 3
+  },
+  "vacuumhub": {
+    "title": "VacuumHub",
+    "category": "Устройства",
+    "summary": "Платформа для своего Linux-сервера с каталогом роботов-пылесосов, озвучек и прошивок."
+  },
+  "VetrOFF-Core": {
+    "category": "Сеть",
+    "summary": "Консольный клиент и сервер VPN для Linux, macOS и Windows."
+  },
+  "3x-ui": {
+    "title": "3x-ui",
+    "category": "Сеть",
+    "summary": "Веб-панель для управления VPN-подключениями, клиентами, подписками и маршрутизацией."
+  },
+  "Firewall-UI": {
+    "category": "Сеть",
+    "summary": "Веб-панель для управления файрволлом Linux, правилами доступа и открытыми портами."
+  },
+  "AI-bot": {
+    "category": "Боты",
+    "summary": "Бот на Go для бесед ВКонтакте с ИИ-провайдерами, веб-панелью и локальной историей."
+  },
+  "boosty_downloader": {
+    "title": "Boosty Downloader",
+    "category": "Утилиты",
+    "summary": "Веб-панель для архивации публикаций Boosty, доступных вашему аккаунту."
+  },
+  "MBpostel": {
+    "category": "Утилиты",
+    "summary": "Программа для учёта постельного белья в гостиницах и хостелах."
+  },
+  "MBpostel_updater": {
+    "title": "MBpostel Updater",
+    "category": "Утилиты",
+    "summary": "Компонент обновления программы MBpostel."
+  },
+  "test001": {
+    "category": "Учебное",
+    "summary": "Учебный репозиторий с упражнениями на C#."
+  },
+  "b4": {
+    "category": "Сеть",
+    "summary": "Сетевой обработчик пакетов с веб-интерфейсом для работы с DPI."
+  },
+  "hiddify-app": {
+    "category": "Android",
+    "summary": "Форк Hiddify с клиентом VetrOFF для Android и релизами APK."
+  },
+  "hysteria2": {
+    "category": "Сеть",
+    "summary": "Установщик Hysteria 2 для Ubuntu 22.04 и 24.04."
+  },
+  "KitsuneMagisk": {
+    "category": "Android",
+    "summary": "Ветка KitsuneMagisk, инструмента управления root-доступом и модулями Android."
+  },
+  "multiserversubgen": {
+    "category": "Сеть",
+    "summary": "Управление несколькими серверами 3X-UI и подписками Xray через веб-интерфейс."
+  },
+  "NVIDIA-patcher": {
+    "category": "Устройства",
+    "summary": "Патчер для включения поддержки 3D-ускорения на ряде видеокарт NVIDIA."
+  },
+  "openwrt-passwall2": {
+    "category": "Сеть",
+    "summary": "Пакет PassWall 2 для настройки прокси и маршрутизации в OpenWrt."
+  },
+  "podkop": {
+    "category": "Сеть",
+    "summary": "Инструмент управления прокси и маршрутизацией на роутерах OpenWrt."
+  },
+  "SharX": {
+    "category": "Сеть",
+    "summary": "Панель на базе 3X-UI с мониторингом через Grafana, Prometheus и Loki."
+  },
+  "VPN_bot_for_3X-UI": {
+    "title": "VPN Bot for 3X-UI",
+    "category": "Боты",
+    "summary": "Telegram-бот на Python для управления VPN-подписками через 3X-UI."
+  },
+  "xray-with-selfsni": {
+    "category": "Сеть",
+    "summary": "Руководство по настройке сервера Xray с VLESS и собственным сайтом."
+  },
+  "zapret": {
+    "category": "Сеть",
+    "summary": "Кроссплатформенные инструменты для работы с DPI."
+  },
+  "zapret-win-bundle": {
+    "category": "Сеть",
+    "summary": "Пакет готовых сборок zapret и blockcheck для Windows."
+  },
+  "zapret2": {
+    "category": "Сеть",
+    "summary": "Вторая версия набора инструментов для работы с DPI."
+  }
+}
