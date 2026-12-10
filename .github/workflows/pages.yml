@@ -28,6 +28,11 @@ jobs:
         env:
           CATALOG_GITHUB_TOKEN: ${{ github.token }}
         run: python3 scripts/build.py --refresh
+      - name: Verify generated entry page
+        run: |
+          test -s _site/index.html
+          grep -q 'class="brand-name"' _site/index.html
+          grep -q 'id="project-grid"' _site/index.html
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
@@ -45,3 +50,16 @@ jobs:
     steps:
       - uses: actions/deploy-pages@v5
         id: deployment
+      - name: Check published catalog
+        env:
+          SITE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          for attempt in 1 2 3 4 5 6; do
+            if curl -fsSL --max-time 15 "${SITE_URL}?build=${GITHUB_SHA}" -o /tmp/published.html && grep -q 'id="project-grid"' /tmp/published.html && grep -q 'class="brand-name"' /tmp/published.html; then
+              echo 'Published catalog verified'
+              exit 0
+            fi
+            sleep 10
+          done
+          echo '::error::Public URL does not serve the project catalog'
+          exit 1
